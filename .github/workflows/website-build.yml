@@ -18,10 +18,12 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0 # MDU reads the last change of each page from the history
 
       - name: Lint and render German and English sites
         env:
-          MDU_IMAGE: capjan/mdu:6.6.0@sha256:51f887e637076983281fc7fbd60a6a53c22c42cb4c485d6330367113938b23d2
+          MDU_IMAGE: capjan/mdu:6.12.1@sha256:57f3a6ab8386c01ecd141f99c30ed60ec7c81d96587cbe10de9d1e788d5f99c5
         run: |
           set -eu
           docker run --rm --platform linux/amd64 --volume "$PWD:/work" --workdir /work --user "$(id -u):$(id -g)" "$MDU_IMAGE" lint ./de

@@ -1,5 +1,5 @@
 ---
-title: Datenschutz in der macOS-App Ten Fingers – Ten Fingers
+title: Datenschutz in der macOS-App Ten Fingers
 description: Datenschutzerklärung für die macOS-App Ten Fingers.
 navigation:
   visible: false

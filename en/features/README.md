@@ -1,62 +1,84 @@
 ---
-title: Features – Ten Typing Fingers
-description: Explore lessons, keyboard hints, and training statistics in Ten Typing Fingers for macOS.
+title: Mac typing tutor features | Ten Typing Fingers
+description: What the typing tutor Ten Typing Fingers can do. Lessons, timed practice, finger zones, weak key practice, and statistics.
 navigation:
   title: Features
-  order: 10
+  order: 7
   placement: top
 ---
 
-# From your first keystroke to confident typing
+# What Ten Typing Fingers can do
 
-Ten Typing Fingers combines focused practice with visual guidance and clear results. Know what to work on before, during, and after each session.
+The short version. The [guide](../guide/README.md) explains how to use everything.
 
-## 1. Choose a lesson
+## Hints while you type
 
-Start with the home row and expand your practice one step at a time. Each lesson card shows the keys it covers and your training progress, so you can find an exercise that fits your next goal.
+^^^
+![Hands, typing line, and on-screen keyboard, the next key and the matching finger are colored](../assets/next-finger-light.png#only-light){.image-zoom-on width="960"}
+![Hands, typing line, and on-screen keyboard, the next key and the matching finger are colored](../assets/next-finger-dark.png#only-dark){.image-zoom-on width="960"}
+^^^ You see the next key, the finger for it, and the way there.
 
-![Lesson selection showing exercises, keyboard coverage, and personal progress](../assets/lesson-selection-light.png#only-light)
-![Lesson selection showing exercises, keyboard coverage, and personal progress](../assets/lesson-selection-dark.png#only-dark)
+The hands show the right finger, including the one for Shift. The text moves past a fixed focus point, or you read it line by line on the reading line. Every hint can be hidden, until you type without looking.
 
-Want to practise your own text? Create a lesson with content that matters to you.
+[More about the hints](../guide/typing-hints/README.md)
 
-## 2. Practise with guidance
+## Lessons
 
-Focus on the practice text. The virtual keyboard helps you find the next key and the finger to use.
+^^^
+![Card of the first lesson with a small keyboard, speed, accuracy, and rank](../assets/lesson-card-light.png#only-light){.image-zoom-on width="374"}
+![Card of the first lesson with a small keyboard, speed, accuracy, and rank](../assets/lesson-card-dark.png#only-dark){.image-zoom-on width="374"}
+^^^ Each card shows the keys, your speed, your accuracy, and your rank.
 
-![Typing practice with exercise text, the next key highlighted, and coloured finger zones](../assets/typing-training-light.png#only-light)
-![Typing practice with exercise text, the next key highlighted, and coloured finger zones](../assets/typing-training-dark.png#only-dark)
+The course goes from the home row to punctuation, numbers, and programming keywords, in 19 languages. All lessons are open from the start. You can practice your own texts the same way, including tabs and line breaks.
 
-- **Next key:** See which key to press on the virtual keyboard.
-- **Finger zones:** Use coloured areas to learn finger placement, either always visible or only for the current zone.
-- **Home row:** Display hints for your fingers’ starting positions.
-- **Your preferences:** Turn hints on or off in the lesson menu as your confidence grows.
+[More about lessons](../guide/lessons/README.md)
 
-## 3. Understand your results
+## Timed practice
 
-After each completed exercise, review your speed, accuracy, errors, and score. The keyboard error distribution helps you spot difficult keys, while the timeline shows how your performance changed during the session.
+^^^
+![Card of the Top 200 practice with speed, history, accuracy, and rank](../assets/practice-card-light.png#only-light){.image-zoom-on width="374"}
+![Card of the Top 200 practice with speed, history, accuracy, and rank](../assets/practice-card-dark.png#only-dark){.image-zoom-on width="374"}
+^^^ Every session draws new words.
 
-![Training results showing speed, accuracy, error distribution, and the session timeline](../assets/training-results-light.png#only-light)
-![Training results showing speed, accuracy, error distribution, and the session timeline](../assets/training-results-dark.png#only-dark)
+For 30 seconds, 1, 2, or 5 minutes, you type the most common words in your language, one of six topics, or your own list of up to 5,000 words. Punctuation, numbers, and capital letters can be turned on or off.
 
-Repeat the lesson to work on those keys, or return to the overview to choose your next exercise.
+[More about timed practice](../guide/timed-practice/README.md)
 
-## Stay comfortable and focused
+## Statistics
 
-**Navigate with the keyboard.** Use the arrow keys, Tab, Return, and Escape to move through the app between exercises. Mouse and trackpad controls are available too.
+^^^
+![Four cards with typing speed, accuracy, errors, and points, each with a small chart](../assets/key-figures-light.png#only-light){.image-zoom-on width="1161"}
+![Four cards with typing speed, accuracy, errors, and points, each with a small chart](../assets/key-figures-dark.png#only-dark){.image-zoom-on width="1161"}
+^^^ Speed, accuracy, errors, and points, each with its history and your best result.
 
-**Make yourself comfortable.** Choose a light or dark appearance and adjust text size in the View menu.
+You see the typing errors for each key, the keys you often mix up, and a chart of your speed. Practice Weak Spots finds your weakest letters for you. The ranks go from Beginner to Master.
 
-**Practise locally, without ads.** Ten Typing Fingers is a native macOS app. Your training data stays on your Mac, with no account to create. [Read about app privacy](../privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/README.md).
+[More about statistics](../guide/statistics/README.md)
 
-## Start your next practice session
+## Six error modes
 
-For macOS 14 or later. Installation and updates are handled by the Mac App Store.
+With Free Choice, you decide whether to fix a typo. With Flawless, the first error ends the session. [Compare all six](../guide/error-modes/README.md)
+
+## Keyboard and appearance
+
+- 35 input sources, including Dvorak and Colemak, detected automatically
+- MacBook or Magic Keyboard, ANSI or ISO
+- Interface in English, German, Danish, French, Spanish, Italian, Dutch, and Portuguese
+- Light, dark, and in your accent color, at any size from 80 to 200 percent
+- Works entirely without a mouse
+
+[Languages and keyboards](../guide/keyboard/README.md) · [Settings](../guide/settings/README.md) · [Keyboard shortcuts](../guide/shortcuts/README.md)
+
+## Price and privacy
+
+You buy Ten Typing Fingers once. There is no subscription, there are no in-app purchases, and there are no ads. You don’t need an account, and your training data stays on your Mac. [App privacy](../privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/README.md)
+
+For macOS 14 or later.
 
 [![Download on the Mac App Store](../assets/app-store-badge.svg)](https://apps.apple.com/us/app/ten-typing-fingers/id6483865396)
 
-[Have a question? Get support.](../support/README.md)
+Outside the US, the app is called Ten Fingers. Look for that name in your Mac App Store, or see [Ten Fingers in the UK store](https://apps.apple.com/gb/app/ten-fingers/id6476569115?mt=12).
 
 ---
 
-[Contact & imprint](../contact/README.md) · [Website privacy](../privacy-policy/privacy-policy-on-this-website/README.md) · [App privacy](../privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/README.md) · [Deutsch](https://www.tenfingers.app/)
+[Contact & imprint](../contact/README.md) · [Website privacy](../privacy-policy/privacy-policy-on-this-website/README.md) · [App privacy](../privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/README.md) · [Deutsch](https://www.tenfingers.app/features/)

@@ -1,6 +1,6 @@
 ---
-title: Support – Ten Fingers
-description: Kontakt zum Support von Ten Fingers.
+title: Hilfe und Support für Ten Fingers
+description: Hilfe zu Ten Fingers bekommen, einen Fehler melden oder eine Idee vorschlagen.
 navigation:
   title: Support
   order: 20
@@ -9,27 +9,31 @@ navigation:
 
 # Wie kann ich dir helfen?
 
-Du hast eine Frage zu Ten Fingers, ein Problem beim Training oder eine Idee für die App? Schreib an [support@tenfingers.app](mailto:support@tenfingers.app).
+Viele Antworten stehen schon in den [häufigen Fragen](../anleitung/fragen/README.md) und in der [Anleitung](../anleitung/README.md).
 
-## Ein Problem melden
+Wenn du dort nicht weiterkommst, schreib mir an [support@tenfingers.app](mailto:support@tenfingers.app). Deine Nachricht landet direkt bei mir, dem Entwickler.
 
-Damit ich dein Anliegen nachvollziehen kann, helfen diese Angaben:
+## Oft gesucht
 
-- Deine App-Version und macOS-Version.
-- Was du machen wolltest und was stattdessen passiert ist.
-- Die Schritte, mit denen sich das Problem wiederholen lässt.
-- Falls hilfreich: ein Screenshot ohne persönliche Informationen.
+- [Den Fehlerton ausschalten](../anleitung/tipphilfen/README.md#toene-und-pausen)
+- [Ein Ergebnis fehlt](../anleitung/fragen/README.md#ueben)
+- [Die Bildschirmtastatur sieht falsch aus](../anleitung/tastatur/README.md#iso-oder-ansi)
+- [Schwache Tasten üben](../anleitung/statistik/README.md#schwache-tasten-ueben)
+- [Hilfen ausblenden](../anleitung/tipphilfen/README.md#blind-tippen-lernen)
 
-## Ideen und öffentliches Feedback
+## Einen Fehler melden
 
-Fehlerberichte und Funktionswünsche kannst du auch über [GitHub Issues](https://github.com/capjan/ten-fingers/issues) teilen. Die Beiträge sind öffentlich. Bitte sende persönliche Informationen oder Angaben zu Käufen ausschließlich per E-Mail.
+Mit diesen Angaben kann ich am schnellsten helfen:
 
-## Schnell weiterkommen
+- Welche Version von Ten Fingers und macOS benutzt du? Die App-Version steht in der Menüleiste unter „Ten Fingers“ und „Über Ten Fingers“.
+- Was wolltest du tun, und was ist stattdessen passiert?
+- Passiert es jedes Mal? Falls ja, mit welchen Schritten?
+- Ein Bildschirmfoto hilft oft mehr als eine lange Beschreibung. Achte darauf, dass nichts Privates zu sehen ist.
 
-- [Lektionen, Tastaturhilfen und Ergebnisse kennenlernen](../features/README.md)
-- [Datenschutz in der macOS-App](../datenschutz-macos/README.md)
-- [Allgemeiner Kontakt und Impressum](../kontakt/README.md)
+## Eine Idee vorschlagen
+
+Schreib mir eine E-Mail oder eröffne ein [Issue auf GitHub](https://github.com/capjan/ten-fingers/issues). Dort sind alle Beiträge öffentlich. Schick mir persönliche Angaben und Fragen zu deinem Kauf deshalb bitte per E-Mail.
 
 ---
 
-[Impressum](../kontakt/README.md) · [Datenschutz Website](../datenschutzerklaerung/README.md) · [Datenschutz App](../datenschutz-macos/README.md) · [English](https://en.tenfingers.app/)
+[Impressum](../kontakt/README.md) · [Datenschutz Website](../datenschutzerklaerung/README.md) · [Datenschutz App](../datenschutz-macos/README.md) · [English](https://en.tenfingers.app/support/)

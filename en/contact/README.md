@@ -1,5 +1,5 @@
 ---
-title: Contact – Ten Typing Fingers
+title: Contact and imprint | Ten Typing Fingers
 description: Imprint and contact information for Ten Typing Fingers.
 navigation:
   title: Contact

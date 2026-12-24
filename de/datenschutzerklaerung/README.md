@@ -1,5 +1,5 @@
 ---
-title: Datenschutz auf dieser Webseite – Ten Fingers
+title: Datenschutz auf dieser Webseite | Ten Fingers
 description: Datenschutzhinweise für die Ten-Fingers-Webseite.
 navigation:
   visible: false

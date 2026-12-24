@@ -1,28 +1,26 @@
 ---
-title: Story – Ten Fingers
-description: Die Geschichte hinter der Entwicklung von Ten Fingers.
+title: Über Ten Fingers und den Entwickler
+description: Wer hinter Ten Fingers steckt und was mir an der App wichtig ist.
 navigation:
   title: Über die App
   order: 30
   placement: top
 ---
 
-# Ein Tipptrainer aus Freude am Entwickeln
+# Über Ten Fingers
 
-Ich bin Jan, der Entwickler von Ten Fingers. Die Idee zur App entstand aus einem einfachen Wunsch: 10-Finger-Schreiben auf dem Mac in einer nativen, übersichtlichen App zu üben.
+Ich bin Jan und entwickle Ten Fingers. Angefangen hat es damit, dass ich auf dem Mac 10-Finger-Schreiben üben wollte, in einem Programm, das sich wie ein Mac-Programm anfühlt und nicht überladen ist.
 
 ## Was mir wichtig ist
 
-Beim Training soll der Übungstext im Mittelpunkt stehen. Tastaturhilfen unterstützen dich beim Lernen; die Auswertung zeigt dir anschließend, woran du weiterarbeiten kannst. Auch zwischen den Übungen soll sich die App mit der Tastatur bedienen lassen.
+Beim Üben soll der Text im Mittelpunkt stehen. Tastatur, Hände und Farben helfen dir am Anfang und verschwinden, wenn du sie nicht mehr brauchst. Die Statistik soll dir sagen, woran du als Nächstes arbeiten kannst. Und weil es ums Tippen geht, funktioniert die ganze App auch ohne Maus.
 
-Ten Fingers ist ein unabhängig entwickeltes Projekt. Ich kümmere mich um Gestaltung, Entwicklung und Support. Die App kommt ohne Werbung aus und speichert Trainingsdaten lokal auf deinem Mac.
+Gestaltung, Entwicklung und Support mache ich selbst. Es gibt keine Werbung in der App, und deine Trainingsdaten bleiben auf deinem Mac.
 
-## Gemeinsam besser werden
+## Sag mir deine Meinung
 
-Ich entwickle Ten Fingers weiter. Wenn dir etwas fehlt oder du im Alltag auf ein Problem stößt, freue ich mich über eine Nachricht. Konkrete Rückmeldungen helfen mir, die App zu verbessern.
-
-[Feedback geben oder Unterstützung erhalten →](../support/README.md)
+Fehlt dir etwas? Stört dich etwas? [Schreib mir](../support/README.md).
 
 ---
 
-[Impressum](../kontakt/README.md) · [Datenschutz Website](../datenschutzerklaerung/README.md) · [Datenschutz App](../datenschutz-macos/README.md) · [English](https://en.tenfingers.app/)
+[Impressum](../kontakt/README.md) · [Datenschutz Website](../datenschutzerklaerung/README.md) · [Datenschutz App](../datenschutz-macos/README.md) · [English](https://en.tenfingers.app/story/)

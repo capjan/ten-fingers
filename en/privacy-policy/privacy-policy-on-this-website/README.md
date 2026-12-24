@@ -1,5 +1,5 @@
 ---
-title: Privacy Policy on this Website – Ten Typing Fingers
+title: Privacy policy for this website | Ten Typing Fingers
 description: Privacy information about the Ten Typing Fingers website.
 navigation:
   visible: false

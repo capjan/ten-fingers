@@ -1,6 +1,6 @@
 ---
-title: Ten Fingers – 10-Finger-Schreiben auf dem Mac lernen
-description: Lerne 10-Finger-Schreiben mit Ten Fingers für macOS. Geführte Lektionen, visuelle Tastaturhilfen und persönliche Trainingsstatistiken.
+title: 10 Finger schreiben lernen auf dem Mac | Ten Fingers
+description: Tipptrainer für macOS. 10-Finger-Schreiben lernen mit Lektionen, Handanzeige und Statistik. Einmal kaufen, kein Abo, keine Werbung.
 navigation:
   title: Start
   order: 0
@@ -11,59 +11,62 @@ page:
   pagination: false
 ---
 
-# Dein Tipptraining im Überblick
+<div align="center">
 
-```hero
-title: 10-Finger-Schreiben lernen
-text: Übe auf deinem Mac mit geführten Lektionen, farbigen Tastaturhilfen und Statistiken zu deinem Fortschritt.
-effect: flow
-width: full
-align: center
-height: 350
-speed: 0
-colors:
-  accent: "#4b8fff"
-actions:
-  - text: Im Mac App Store laden
-    link: https://apps.apple.com/de/app/ten-fingers/id6476569115?mt=12
-```
+# 10-Finger-Schreiben auf dem Mac lernen
 
-Für macOS 14 oder neuer · Ohne Werbung · Trainingsdaten bleiben auf deinem Mac
+Ein Tipptrainer für den Einstieg und zum Umlernen.<br>Beim Tippen siehst du, welcher Finger dran ist, und danach, welche Tasten noch haken.
+
+[![Laden im Mac App Store](assets/app-store-badge.svg)](https://apps.apple.com/de/app/ten-fingers/id6476569115?mt=12)
+
+Einmal kaufen. Kein Abo, keine In-App-Käufe, keine Werbung. Für macOS 14 oder neuer.
+
+</div>
 
 <div class="image-gallery">
 
 ^^^
+![Tippübung mit Text, Händen und farbiger Bildschirmtastatur](assets/typing-training-light.png#only-light){.image-frame .image-zoom-on width="960"}
+![Tippübung mit Text, Händen und farbiger Bildschirmtastatur](assets/typing-training-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+^^^ Beim Tippen siehst du die nächste Taste und den Finger dazu.
+
+^^^
+![Statistik mit Tempo, Genauigkeit, Tippfehlern je Taste und Verlauf](assets/training-results-light.png#only-light){.image-frame .image-zoom-on width="960"}
+![Statistik mit Tempo, Genauigkeit, Tippfehlern je Taste und Verlauf](assets/training-results-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+^^^ Danach siehst du, wie schnell und genau du warst und welche Tasten noch Übung brauchen.
+
+^^^
 ![Lektionsübersicht mit Tastaturvorschauen und bisherigen Trainingsergebnissen](assets/lesson-selection-light.png#only-light){.image-frame .image-zoom-on width="960"}
 ![Lektionsübersicht mit Tastaturvorschauen und bisherigen Trainingsergebnissen](assets/lesson-selection-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ Wähle eine Lektion. Die Tastaturvorschau zeigt dir, welche Tasten du darin übst.
+^^^ Such dir eine Lektion aus. Die kleine Tastatur zeigt, welche Tasten du darin übst.
 
 ^^^
-![Tippübung mit Übungstext, hervorgehobener Taste und farbigen Fingerzonen](assets/typing-training-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Tippübung mit Übungstext, hervorgehobener Taste und farbigen Fingerzonen](assets/typing-training-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ Die virtuelle Tastatur zeigt dir die nächste Taste und den passenden Finger.
-
-^^^
-![Trainingsstatistik mit Tempo, Genauigkeit, Fehlerverteilung und Verlauf](assets/training-results-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Trainingsstatistik mit Tempo, Genauigkeit, Fehlerverteilung und Verlauf](assets/training-results-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ Sieh nach der Übung, wie schnell und genau du getippt hast und welche Tasten du weiter üben kannst.
+![Übersicht der Trainings mit Themen, Tempo und Verlauf](assets/timed-training-light.png#only-light){.image-frame .image-zoom-on width="960"}
+![Übersicht der Trainings mit Themen, Tempo und Verlauf](assets/timed-training-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+^^^ Trainiere gegen die Uhr, mit fertigen Themen oder deinen eigenen Wörtern.
 
 </div>
 
-[Alle Funktionen entdecken](features/README.md)
+<div style="max-width: 940px; margin: 0 auto">
 
-## Für deinen Mac gemacht
+## Was du damit machst
 
-Eine native macOS-App mit heller und dunkler Darstellung. Bediene sie mit Tastatur, Maus oder Trackpad und passe die Textgröße an deine Bedürfnisse an.
+- **Von vorn anfangen:** Der Kurs führt von der Grundstellung bis zu Satzzeichen und Zahlen.
+- **Schwache Tasten üben:** Die Statistik zeigt, wo du dich vertippst. Diese Buchstaben übst du gleich dort.
+- **Gegen die Uhr tippen:** Trainings von 30 Sekunden bis 5 Minuten, mit immer neuen Wörtern.
+- **Eigene Texte üben:** Fachbegriffe, Vokabeln oder Quellcode, mit Tabulatoren und Zeilenumbrüchen.
 
-Deine Trainingsdaten werden lokal gespeichert. Du brauchst kein Benutzerkonto, und Werbung unterbricht dich nicht beim Üben. [Mehr zum Datenschutz](datenschutz-macos/README.md).
+## Für den Mac gemacht
 
-## Bereit für die erste Lektion?
+Ten Fingers ist ein echtes Mac-Programm. Du bedienst es mit Tastatur, Maus oder Trackpad, hell oder dunkel und so groß, wie du es brauchst. Lektionen gibt es in 19 Sprachen und für 35 Eingabequellen. [Alle Funktionen](features/README.md)
 
-Beginne mit der Grundstellung oder wähle eine Lektion für die Tasten, die du sicherer treffen möchtest.
+Du brauchst kein Benutzerkonto, und deine Ergebnisse bleiben auf deinem Mac. [Mehr zum Datenschutz](datenschutz-macos/README.md)
 
-[![Laden im Mac App Store](assets/app-store-badge.svg)](https://apps.apple.com/de/app/ten-fingers/id6476569115?mt=12)
+## Neu hier?
 
-[Fragen zur App?](support/README.md)
+Die [ersten Schritte](anleitung/erste-schritte/README.md) bringen dich in ein paar Minuten zum ersten Ergebnis. Wo die Finger liegen und wie du sinnvoll übst, steht in den [Grundlagen](grundlagen/README.md), auch ohne App.
+
+</div>
 
 ---
 

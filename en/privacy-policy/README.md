@@ -1,5 +1,5 @@
 ---
-title: Privacy Policy – Ten Typing Fingers
+title: Privacy policy | Ten Typing Fingers
 description: Privacy information for the Ten Typing Fingers website and macOS app.
 navigation:
   visible: false
