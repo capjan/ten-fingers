@@ -9,35 +9,63 @@ navigation:
 
 # Privacy Policy on this Website
 
-## Who we are
+In short: this website sets no cookies, does not track you, and loads nothing from other providers.
 
-Our website address is: https://en.tenfingers.app.
+## Who is responsible
 
-## Browser storage and cookies
+Jan Ruhländer<br>
+Antipper 8<br>
+24143 Kiel<br>
+Germany<br>
+Email: [privacy@tenfingers.app](mailto:privacy@tenfingers.app)
 
-This website does not set cookies. MDU stores display and navigation preferences such as the color theme, navigation panel widths, and collapsed states in the browser's local storage (`localStorage`). Temporary states for expanded menus are kept in session storage (`sessionStorage`) for the current browser session. These values are not sent to me and can be deleted through your browser's site data settings.
+This policy applies to https://en.tenfingers.app. The app has [its own policy](../privacy-policy-in-the-macos-app-ten-typing-fingers/README.md).
 
-## Technical processing
+## When you visit the website
 
-When you visit this site, the server processes your IP address and the requested URL to deliver the page. The site has no user accounts or contact forms and uses no analytics or tracking services. Routine page requests are not stored in access logs.
+The server processes your IP address and the requested address to send you the page. It isn’t technically possible without that. Visits are not logged. The legal basis is my legitimate interest in providing the website (Art. 6(1)(f) GDPR).
+
+The server is run by my hosting provider, netcup GmbH.
+
+## What your browser stores
+
+The website remembers in your browser how you set it up: light or dark color theme, the width of the navigation, and which sections are collapsed (`localStorage`). Which menus are open is kept only for the current session (`sessionStorage`).
+
+This is used only for display and is not sent to me. Under Section 25(2) no. 2 of the German TDDDG, it does not require consent. You can delete it in your browser together with the website data.
 
 ## Links to other websites
 
-This site contains links to other websites. A connection to the linked website is made only after you follow a link. The provider's privacy information then applies.
+I link to the App Store and to GitHub, for example. A connection is made only when you click a link. The privacy policy of that provider then applies. Posts on GitHub are public.
 
-## Sharing and retention
+## When you write to me
 
-The display and navigation preferences stored in your browser are not sent to me. I do not create user profiles or use analytics or tracking services.
+I then receive your email address, your name if it is part of the email, and everything you write or attach. I use this only to reply to you and to sort out the problem or question. The legal basis is my legitimate interest in answering requests (Art. 6(1)(f) GDPR).
 
-## Contact information
+Email is handled by my provider, Variomedia. I delete messages once your request is settled and I no longer need them.
 
-If you have any questions or concerns about our privacy practices, please contact us at [privacy@tenfingers.app](mailto:privacy@tenfingers.app).
+## Your rights
+
+If I hold data about you, for example because you wrote to me, I will tell you what it is when you ask. Within the scope of the GDPR, you can also have it corrected or deleted, or have its processing restricted.
+
+You can also object to the processing on grounds relating to your particular situation.
+
+A short email to [privacy@tenfingers.app](mailto:privacy@tenfingers.app) is enough.
+
+You can also complain to a data protection authority. The one responsible for me is:
+
+Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein<br>
+Holstenstraße 98<br>
+24103 Kiel<br>
+Germany<br>
+[https://www.datenschutzzentrum.de/](https://www.datenschutzzentrum.de/)
 
 ## Changes to this privacy policy
 
-This Privacy Policy may be updated to reflect changes to the website. The current version is available at this address:
+If something changes in the website or in the law, I update this policy. The current version is available at this address:
 
 [https://en.tenfingers.app/privacy-policy/privacy-policy-on-this-website/](https://en.tenfingers.app/privacy-policy/privacy-policy-on-this-website/)
+
+Last changed: December 24, 2026
 
 ---
 

@@ -9,35 +9,61 @@ navigation:
 
 # Datenschutz auf dieser Webseite
 
-## Wer ich bin
+Kurz gesagt: Diese Webseite setzt keine Cookies, verfolgt dich nicht und lädt nichts von anderen Anbietern nach.
 
-Mein Name ist Jan Ruhländer und die Adresse dieser Website ist https://www.tenfingers.app.
+## Wer verantwortlich ist
 
-## Browser-Speicher und Cookies
+Jan Ruhländer<br>
+Antipper 8<br>
+24143 Kiel<br>
+E-Mail: [privacy@tenfingers.app](mailto:privacy@tenfingers.app)
 
-Diese Website setzt keine Cookies. MDU speichert Anzeige- und Navigationsoptionen wie das Farbschema, die Breite der Navigationsbereiche und den Ein-/Ausklappzustand im lokalen Browserspeicher (`localStorage`). Vorübergehende Zustände geöffneter Menüs speichert der Browser für die aktuelle Sitzung (`sessionStorage`). Diese Werte werden nicht an mich übertragen und können über die Website-Daten deines Browsers gelöscht werden.
+Diese Erklärung gilt für https://www.tenfingers.app. Für die App gibt es eine [eigene Erklärung](../datenschutz-macos/README.md).
 
-## Technische Verarbeitung
+## Wenn du die Webseite aufrufst
 
-Beim Aufruf verarbeitet der Server die IP-Adresse und die angeforderte Adresse, um die Seite auszuliefern. Die Website verwendet keine Benutzerkonten, Kontaktformulare, Analyse- oder Tracking-Dienste. Routinezugriffe werden nicht als Zugriffsprotokoll gespeichert.
+Der Server verarbeitet deine IP-Adresse und die angeforderte Adresse, um dir die Seite zu schicken. Ohne das geht es technisch nicht. Zugriffe werden nicht protokolliert. Rechtsgrundlage ist mein berechtigtes Interesse, die Webseite bereitzustellen (Art. 6 Abs. 1 Buchst. f DSGVO).
 
-## Links zu anderen Websites
+Der Server steht bei meinem Hosting-Anbieter, der netcup GmbH.
 
-Diese Website enthält Links zu anderen Websites. Erst wenn du einem solchen Link folgst, wird eine Verbindung zur jeweiligen Website hergestellt. Dort gelten die Datenschutzinformationen des jeweiligen Anbieters.
+## Was dein Browser speichert
 
-## Weitergabe und Speicherung
+Die Webseite merkt sich in deinem Browser, wie du sie eingestellt hast: helles oder dunkles Farbschema, die Breite der Navigation und welche Bereiche eingeklappt sind (`localStorage`). Welche Menüs gerade offen sind, merkt sich der Browser nur für die aktuelle Sitzung (`sessionStorage`).
 
-Die Website sendet die im Browser gespeicherten Anzeige- und Navigationsoptionen nicht an mich. Ich erstelle keine Nutzerprofile und verwende keine Analyse- oder Tracking-Dienste.
+Diese Angaben dienen nur der Anzeige und werden nicht an mich übertragen. Eine Einwilligung ist dafür nach § 25 Abs. 2 Nr. 2 TDDDG nicht nötig. Du löschst sie in deinem Browser mit den Website-Daten.
 
-## Kontakt
+## Links zu anderen Webseiten
 
-Wenn du Fragen zum Datenschutz hast, erreichst du mich unter [privacy@tenfingers.app](mailto:privacy@tenfingers.app).
+Ich verlinke zum Beispiel auf den App Store und auf GitHub. Erst wenn du einen Link anklickst, wird eine Verbindung dorthin aufgebaut. Dann gilt die Datenschutzerklärung des jeweiligen Anbieters. Beiträge auf GitHub sind öffentlich.
+
+## Wenn du mir schreibst
+
+Dann bekomme ich deine E-Mail-Adresse, deinen Namen, falls er in der E-Mail steht, und alles, was du mir schreibst oder anhängst. Ich nutze das nur, um dir zu antworten und den Fehler oder die Frage zu klären. Rechtsgrundlage ist mein berechtigtes Interesse daran, Anfragen zu beantworten (Art. 6 Abs. 1 Buchst. f DSGVO).
+
+Die E-Mails laufen über meinen Anbieter Variomedia. Ich lösche sie, wenn dein Anliegen erledigt ist und ich sie nicht mehr brauche.
+
+## Deine Rechte
+
+Wenn ich Daten über dich habe, zum Beispiel weil du mir geschrieben hast, sage ich dir auf Wunsch, welche das sind. Im Rahmen der DSGVO kannst du sie auch berichtigen, löschen oder ihre Verarbeitung einschränken lassen.
+
+Du kannst der Verarbeitung außerdem widersprechen, wenn es dafür Gründe gibt, die sich aus deiner besonderen Situation ergeben.
+
+Eine kurze E-Mail an [privacy@tenfingers.app](mailto:privacy@tenfingers.app) genügt.
+
+Du kannst dich auch bei einer Datenschutzbehörde beschweren. Für mich zuständig ist:
+
+Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein<br>
+Holstenstraße 98<br>
+24103 Kiel<br>
+[https://www.datenschutzzentrum.de/](https://www.datenschutzzentrum.de/)
 
 ## Änderungen an dieser Datenschutzerklärung
 
-Diese Datenschutzerklärung kann gelegentlich aktualisiert werden, um Änderungen der Website widerzuspiegeln. Die aktuelle Version findest du unter dieser Adresse:
+Wenn sich an der Webseite oder an der Rechtslage etwas ändert, passe ich diese Erklärung an. Die aktuelle Version findest du unter dieser Adresse:
 
-[https://www.tenfingers.app/datenschutzerklaerung/](https://www.tenfingers.app/datenschutzerklaerung/)
+[https://www.tenfingers.app/<wbr>datenschutzerklaerung/](https://www.tenfingers.app/datenschutzerklaerung/)
+
+Stand: 24. Dezember 2026
 
 ---
 
