@@ -14,10 +14,9 @@ In short: Ten Typing Fingers does not collect data about you. What you practice 
 ## Who is responsible
 
 Jan Ruhländer<br>
-Antipper 8<br>
-24143 Kiel<br>
-Germany<br>
 Email: [privacy@tenfingers.app](mailto:privacy@tenfingers.app)
+
+My postal address is in the imprint: [https://en.tenfingers.app/contact/](https://en.tenfingers.app/contact/)
 
 ## What the app stores
 

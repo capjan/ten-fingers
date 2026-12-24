@@ -14,9 +14,9 @@ Kurz gesagt: Diese Webseite setzt keine Cookies, verfolgt dich nicht und lädt n
 ## Wer verantwortlich ist
 
 Jan Ruhländer<br>
-Antipper 8<br>
-24143 Kiel<br>
 E-Mail: [privacy@tenfingers.app](mailto:privacy@tenfingers.app)
+
+Meine Anschrift steht im Impressum: [https://www.tenfingers.app/kontakt/](https://www.tenfingers.app/kontakt/)
 
 Diese Erklärung gilt für https://www.tenfingers.app. Für die App gibt es eine [eigene Erklärung](../datenschutz-macos/README.md).
 

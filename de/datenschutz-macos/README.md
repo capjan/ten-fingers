@@ -14,9 +14,9 @@ Kurz gesagt: Ten Fingers sammelt keine Daten über dich. Was beim Üben entsteht
 ## Wer verantwortlich ist
 
 Jan Ruhländer<br>
-Antipper 8<br>
-24143 Kiel<br>
 E-Mail: [privacy@tenfingers.app](mailto:privacy@tenfingers.app)
+
+Meine Anschrift steht im Impressum: [https://www.tenfingers.app/kontakt/](https://www.tenfingers.app/kontakt/)
 
 ## Was die App speichert
 

@@ -14,10 +14,9 @@ In short: this website sets no cookies, does not track you, and loads nothing fr
 ## Who is responsible
 
 Jan Ruhländer<br>
-Antipper 8<br>
-24143 Kiel<br>
-Germany<br>
 Email: [privacy@tenfingers.app](mailto:privacy@tenfingers.app)
+
+My postal address is in the imprint: [https://en.tenfingers.app/contact/](https://en.tenfingers.app/contact/)
 
 This policy applies to https://en.tenfingers.app. The app has [its own policy](../privacy-policy-in-the-macos-app-ten-typing-fingers/README.md).
 
