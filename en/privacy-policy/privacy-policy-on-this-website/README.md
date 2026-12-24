@@ -35,7 +35,9 @@ If you have any questions or concerns about our privacy practices, please contac
 
 ## Changes to this privacy policy
 
-This Privacy Policy may be updated to reflect changes to the website. The current version is available on this page.
+This Privacy Policy may be updated to reflect changes to the website. The current version is available at this address:
+
+[https://en.tenfingers.app/privacy-policy/privacy-policy-on-this-website/](https://en.tenfingers.app/privacy-policy/privacy-policy-on-this-website/)
 
 ---
 

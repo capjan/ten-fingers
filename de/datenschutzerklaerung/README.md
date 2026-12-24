@@ -35,7 +35,9 @@ Wenn du Fragen zum Datenschutz hast, erreichst du mich unter [privacy@tenfingers
 
 ## Änderungen an dieser Datenschutzerklärung
 
-Diese Datenschutzerklärung kann gelegentlich aktualisiert werden, um Änderungen der Website widerzuspiegeln. Die aktuelle Version findest du auf dieser Seite.
+Diese Datenschutzerklärung kann gelegentlich aktualisiert werden, um Änderungen der Website widerzuspiegeln. Die aktuelle Version findest du unter dieser Adresse:
+
+[https://www.tenfingers.app/datenschutzerklaerung/](https://www.tenfingers.app/datenschutzerklaerung/)
 
 ---
 

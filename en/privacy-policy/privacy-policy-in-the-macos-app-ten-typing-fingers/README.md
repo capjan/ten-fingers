@@ -29,7 +29,9 @@ If you have any questions or concerns about our privacy practices, please contac
 
 ## Changes to this privacy policy
 
-This Privacy Policy may be updated from time to time to reflect changes to our privacy practices. The current version is available on this page.
+This Privacy Policy may be updated from time to time to reflect changes to our privacy practices. The current version is available at this address:
+
+[https://en.tenfingers.app/privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/](https://en.tenfingers.app/privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/)
 
 ---
 
