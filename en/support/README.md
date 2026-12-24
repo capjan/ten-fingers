@@ -1,6 +1,6 @@
 ---
-title: Support – Ten Typing Fingers
-description: Contact Ten Typing Fingers support.
+title: Help and support for Ten Typing Fingers
+description: Get help with Ten Typing Fingers, report a problem, or suggest an idea.
 navigation:
   title: Support
   order: 20
@@ -9,27 +9,31 @@ navigation:
 
 # How can I help?
 
-Have a question about Ten Typing Fingers, a problem during practice, or an idea for the app? Email [support@tenfingers.app](mailto:support@tenfingers.app).
+You may find your answer in the [frequently asked questions](../guide/faq/README.md) or in the [guide](../guide/README.md).
+
+If not, write to me at [support@tenfingers.app](mailto:support@tenfingers.app). Your message goes straight to me, the developer.
+
+## Often looked for
+
+- [Turn off the error sound](../guide/typing-hints/README.md#sounds-and-pauses)
+- [A result is missing](../guide/faq/README.md#practice)
+- [The on-screen keyboard looks wrong](../guide/keyboard/README.md#ansi-or-iso)
+- [Practice weak keys](../guide/statistics/README.md#practice-weak-keys)
+- [Hide the hints](../guide/typing-hints/README.md#practice-without-looking)
 
 ## Report a problem
 
-These details help me understand what happened:
+These details help me find the cause quickly:
 
-- Your app version and macOS version.
-- What you wanted to do and what happened instead.
-- The steps needed to reproduce the problem.
-- If useful, a screenshot with personal information removed.
+- Which versions of Ten Typing Fingers and macOS do you use? You can find the app version in the app menu, in the About window.
+- What did you want to do, and what happened instead?
+- Does it happen every time? If so, what are the steps?
+- A screenshot often says more than a long description. Make sure it shows nothing private.
 
-## Ideas and public feedback
+## Suggest an idea
 
-You can also share bug reports and feature requests through [GitHub Issues](https://github.com/capjan/ten-fingers/issues). Posts are public. Please send personal information or purchase details by email only.
-
-## Find your way
-
-- [Learn about lessons, keyboard hints, and results](../features/README.md)
-- [Privacy in the macOS app](../privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/README.md)
-- [General contact and imprint](../contact/README.md)
+Send me an email or open an [issue on GitHub](https://github.com/capjan/ten-fingers/issues). Everything there is public, so please use email for personal details and questions about your purchase.
 
 ---
 
-[Contact & imprint](../contact/README.md) · [Website privacy](../privacy-policy/privacy-policy-on-this-website/README.md) · [App privacy](../privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/README.md) · [Deutsch](https://www.tenfingers.app/)
+[Contact & imprint](../contact/README.md) · [Website privacy](../privacy-policy/privacy-policy-on-this-website/README.md) · [App privacy](../privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/README.md) · [Deutsch](https://www.tenfingers.app/support/)

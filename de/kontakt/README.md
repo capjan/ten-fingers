@@ -1,5 +1,5 @@
 ---
-title: Kontakt – Ten Fingers
+title: Kontakt und Impressum | Ten Fingers
 description: Impressum und Kontaktinformationen für Ten Fingers.
 navigation:
   title: Kontakt

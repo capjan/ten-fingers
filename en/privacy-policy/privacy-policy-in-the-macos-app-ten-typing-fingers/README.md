@@ -1,5 +1,5 @@
 ---
-title: Privacy Policy in the macOS App Ten Typing Fingers – Ten Typing Fingers
+title: Privacy policy for the macOS app Ten Typing Fingers
 description: Privacy information about the Ten Typing Fingers macOS app.
 navigation:
   visible: false

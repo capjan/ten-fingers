@@ -9,3 +9,5 @@ site:
       primary: "#0a84ff"
   attribution:
     visible: false
+content:
+  glossary: includes/abbreviations.md

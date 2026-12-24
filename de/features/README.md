@@ -1,117 +1,97 @@
 ---
-title: Funktionen – Ten Fingers
-description: Entdecke Lektionen, Trainings auf Zeit, Tastaturhilfen und Statistiken in Ten Fingers für macOS.
+title: Tipptrainer für den Mac, alle Funktionen | Ten Fingers
+icon: material-star-outline
+description: Was der Tipptrainer Ten Fingers kann. Lektionen, Trainings auf Zeit, Fingerzonen, schwache Tasten üben und Statistik.
 navigation:
   title: Funktionen
-  order: 10
+  order: 7
   placement: top
 ---
 
-# Vom ersten Tastendruck zum sicheren Schreiben
+# Was Ten Fingers kann
 
-Ten Fingers verbindet gezielte Übungen mit visuellen Hilfen und verständlichen Ergebnissen. So weißt du vor, während und nach dem Training, worauf es ankommt.
+Ten Fingers ist ein Tipptrainer für den Mac, den du einmal kaufst. Du bekommst ihn im [Mac App Store](https://apps.apple.com/de/app/ten-fingers/id6476569115?mt=12). Hier steht das Wichtigste in Kürze. Wie du etwas benutzt, erklärt die [Anleitung](../anleitung/README.md).
 
-## 1. Die passende Lektion wählen
+## Lektionen
 
-Beginne mit der Grundstellung und erweitere deinen Übungsbereich Schritt für Schritt. Jede Lektionskachel zeigt dir die zugehörigen Tasten und deinen bisherigen Trainingsstand. So findest du schnell eine Übung für dein nächstes Ziel.
+^^^
+![Lektionsübersicht mit Tastaturvorschau und bisherigen Ergebnissen](../assets/lesson-selection-light.png#only-light){.image-frame .image-zoom-on width="960"}
+![Lektionsübersicht mit Tastaturvorschau und bisherigen Ergebnissen](../assets/lesson-selection-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+^^^ Alle Lektionen sind von Anfang an offen.
 
-![Lektionsübersicht mit Übungen, Tastaturabdeckung und persönlichen Fortschrittswerten](../assets/lesson-selection-light.png#only-light)
-![Lektionsübersicht mit Übungen, Tastaturabdeckung und persönlichen Fortschrittswerten](../assets/lesson-selection-dark.png#only-dark)
+- Ein Kurs von der Grundstellung bis zu Satzzeichen, Zahlen und Programmierbegriffen
+- Eigene Lektionen mit deinen Texten, auch mit Tabulatoren und Zeilenumbrüchen
+- Lektionen in 19 Sprachen
 
-- **Schritt für Schritt:** Die Lektionen führen von der Grundstellung bis zu Großschreibung, Satzzeichen und Zahlen.
-- **Für Entwickler:** Übe auch mit Begriffen aus Programmiersprachen.
-- **Eigene Lektionen:** Trainiere mit deinen eigenen Texten, auch mit Quellcode samt Tabulatoren und Zeilenumbrüchen.
+[Mehr über Lektionen](../anleitung/lektionen/README.md)
 
-## 2. Auf Zeit trainieren
+## Trainings auf Zeit
 
-Du kennst die Tasten und möchtest schneller werden? In den Trainings tippst du zufällige Wörter gegen die Uhr, von 30 Sekunden bis 5 Minuten.
+^^^
+![Übersicht der Trainings mit Themen, Tempo und Verlauf](../assets/timed-training-light.png#only-light){.image-frame .image-zoom-on width="960"}
+![Übersicht der Trainings mit Themen, Tempo und Verlauf](../assets/timed-training-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+^^^ Jedes Training zieht bei jedem Start neue Wörter.
 
-![Übersicht der Trainings mit Themen, Tempo und bisherigem Verlauf](../assets/timed-training-light.png#only-light)
-![Übersicht der Trainings mit Themen, Tempo und bisherigem Verlauf](../assets/timed-training-dark.png#only-dark)
+- 30 Sekunden, 1, 2 oder 5 Minuten
+- Die häufigsten Wörter deiner Sprache oder eines von sechs Themen
+- Eigene Trainings mit bis zu 5.000 Wörtern
+- Auf Wunsch mit Satzzeichen, mit Zahlen oder ganz in Kleinbuchstaben
 
-- **Fertige Wortlisten:** Beginne mit „Top 200“, „Top 1000“ oder einem von sechs Themen, von Tech bis Reisen.
-- **Eigene Trainings:** Lege mit ⌘N ein Training mit deiner eigenen Wortliste an.
-- **Textoptionen:** Nimm Satzzeichen, Zahlen und Großbuchstaben dazu. Jede Kombination hat ihren eigenen Verlauf.
+[Mehr über Trainings](../anleitung/trainings/README.md)
 
-## 3. Mit hilfreicher Orientierung üben
+## Hilfen beim Tippen
 
-Konzentriere dich auf den Übungstext. Die virtuelle Tastatur unterstützt dich dabei, die nächste Taste mit dem passenden Finger zu treffen.
+^^^
+![Hände, Tippzeile und Bildschirmtastatur, die nächste Taste und der passende Finger sind farbig](../assets/next-finger-light.png#only-light){.image-frame .image-zoom-on width="960"}
+![Hände, Tippzeile und Bildschirmtastatur, die nächste Taste und der passende Finger sind farbig](../assets/next-finger-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+^^^ Du siehst die nächste Taste, den Finger dazu und den Weg dorthin.
 
-![Tipptraining mit Übungstext, hervorgehobener Taste und farbigen Fingerzonen](../assets/typing-training-light.png#only-light)
-![Tipptraining mit Übungstext, hervorgehobener Taste und farbigen Fingerzonen](../assets/typing-training-dark.png#only-dark)
+- Bildschirmtastatur mit Grundstellung und Fingerzonen
+- Hände, die den richtigen Finger zeigen, auch für die Umschalttaste
+- Text am festen Fokuspunkt oder zeilenweise in der Lesezeile
+- Alles einzeln ausblendbar, bis du blind tippst
+- Pause von Hand oder automatisch, wenn du aufhörst zu tippen
 
-- **Nächste Taste:** Sieh auf der virtuellen Tastatur, welcher Anschlag als Nächstes kommt.
-- **Fingerzonen:** Nutze farbige Bereiche zur Zuordnung der Finger, dauerhaft oder nur für die aktuelle Zone.
-- **Handanzeige:** Sieh, welcher Finger dran ist, auch bei der Umschalttaste.
-- **Grundstellung:** Lass dir die Ausgangsposition deiner Finger anzeigen.
-- **Blickführung:** Lass den Text an einem festen Fokuspunkt vorbeilaufen oder lies ihn Zeile für Zeile.
-- **Akzenttasten:** Übe auch Zeichen wie é, ñ oder â. Die Tastatur zeigt dir jeden einzelnen Tastendruck.
-- **Weniger Hilfe, mehr Können:** Blende Tastenbeschriftung, Fingerzonen oder die ganze Tastatur aus, sobald du sicherer wirst.
-- **Fehlerton:** Auf Wunsch hörst du einen Tippfehler sofort.
-- **Automatische Pause:** Hörst du auf zu tippen, hält die Zeitmessung an. Nach wie vielen Sekunden, bestimmst du.
-- **Ruhe beim Tippen:** Menü und Navigation treten zurück, der Hintergrund lässt sich in drei Stufen abdimmen.
+[Mehr über die Hilfen](../anleitung/tipphilfen/README.md)
 
-### So streng, wie du möchtest
+## Sechs Fehlermodi
 
-Du bestimmst, was bei einem Tippfehler passiert:
+Von „Freie Wahl“, bei der du selbst entscheidest, ob du korrigierst, bis „Makellos“, wo der erste Fehler den Durchgang beendet. [Alle sechs im Vergleich](../anleitung/fehlermodi/README.md)
 
-| Fehlermodus | Was passiert |
-| --- | --- |
-| Freie Wahl | Du entscheidest, ob du korrigierst oder weitertippst. |
-| Fortsetzen | Der Fehler wird markiert und du tippst weiter. |
-| Stoppen | Der Fehler wird markiert und es geht erst mit der richtigen Taste weiter. |
-| Korrektur | Jeder Fehler muss mit der Rückschritttaste korrigiert werden. |
-| Wortgenau | Der Durchgang endet, sobald du ein falsches Wort verlässt. |
-| Makellos | Der Durchgang endet beim ersten Tippfehler. |
+## Statistik
 
-## 4. Ergebnisse verstehen und gezielt weiterüben
+^^^
+![Statistik mit Kennzahlen, Tippfehlerverteilung und Verlauf](../assets/training-results-light.png#only-light){.image-frame .image-zoom-on width="960"}
+![Statistik mit Kennzahlen, Tippfehlerverteilung und Verlauf](../assets/training-results-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+^^^ Tempo, Genauigkeit, Fehler und Punkte, jeweils mit Verlauf und Bestwert.
 
-Nach einer abgeschlossenen Übung zeigt dir die Auswertung Geschwindigkeit, Genauigkeit, Fehler und Punkte, jeweils mit Verlauf und Bestwert. Die Fehlerverteilung auf der Tastatur hilft dir, unsichere Tasten zu erkennen; der zeitliche Verlauf macht Schwankungen während des Trainings sichtbar.
+- Tippfehler je Taste, dazu die Tasten, die du oft verwechselst
+- Schwache Tasten üben: eine Taste auswählen oder „Schwachstellen üben“ die schwächsten Buchstaben suchen lassen
+- Ränge vom Anfänger bis zum Meister, mit dem fehlenden Tempo bis zum nächsten
+- Tempo und Fehler im zeitlichen Verlauf, zum Hineinzoomen
+- Gesamtstatistik über alle Durchgänge
 
-![Trainingsergebnis mit Geschwindigkeit, Genauigkeit, Fehlerverteilung und Verlauf](../assets/training-results-light.png#only-light)
-![Trainingsergebnis mit Geschwindigkeit, Genauigkeit, Fehlerverteilung und Verlauf](../assets/training-results-dark.png#only-dark)
+[Mehr über die Statistik](../anleitung/statistik/README.md)
 
-Wähle eine Taste in der Fehlerverteilung und übe sie sofort, ohne die Statistik zu verlassen. „Schwachstellen üben“ im Menü „Training“ nimmt dir die Auswahl ab und trainiert die Buchstaben mit den meisten Fehlern. Danach wiederholst du die Übung oder gehst direkt zur nächsten.
+## Tastatur und Darstellung
 
-- **Punkte und Ränge:** Arbeite dich vom Anfänger bis zum Meister hoch. Die Statistik sagt dir, wie viel Tempo bis zum nächsten Rang fehlt.
-- **Häufig verwechselt:** Erkenne, welche Taste du statt der richtigen getroffen hast.
-- **Verlauf im Detail:** Zoome in das Diagramm und sieh, wann dein Tempo nachlässt und wo Fehler passieren.
-- **Gesamtstatistik:** Trainingszeit, getippte Zeichen, Tempo und Genauigkeit über alle Durchgänge.
+- 35 Eingabequellen, darunter Dvorak und Colemak, automatisch erkannt
+- MacBook oder Magic Keyboard, ISO oder ANSI
+- Oberfläche auf Deutsch, Englisch, Dänisch, Französisch, Spanisch, Italienisch, Niederländisch und Portugiesisch
+- Hell, dunkel und in deiner Akzentfarbe
+- Größe der App von 80 bis 200 Prozent, Schrift und Cursor frei wählbar
+- Komplett ohne Maus bedienbar, siehe [Tastenkürzel](../anleitung/tastenkuerzel/README.md)
 
-## Passend zu deiner Tastatur
+[Alle Sprachen und Tastaturen](../anleitung/tastatur/README.md) · [Einstellungen](../anleitung/einstellungen/README.md)
 
-- **Sprachen:** Lektionen gibt es auf Dänisch, Deutsch, Englisch, Finnisch, Französisch, Griechisch, Italienisch, Niederländisch, Norwegisch (Bokmål), Polnisch, Portugiesisch, Rumänisch, Russisch, Schwedisch, Spanisch, Tschechisch, Türkisch, Ukrainisch und Ungarisch.
-- **Eingabequellen:** 35 Layouts werden unterstützt, darunter auch Dvorak und Colemak. Ten Fingers erkennt automatisch, welches du gerade verwendest.
-- **Bauform:** Die Bildschirmtastatur zeigt dein MacBook oder Magic Keyboard, als ISO oder ANSI.
-- **Oberfläche:** Die App selbst gibt es auf Deutsch, Englisch, Dänisch, Französisch, Spanisch, Italienisch, Niederländisch und Portugiesisch.
+## Preis und Datenschutz
 
-## Angenehm bedienen, konzentriert bleiben
+Du kaufst Ten Fingers einmal. Es gibt kein Abo, keine In-App-Käufe und keine Werbung. Ein Benutzerkonto brauchst du nicht, und deine Trainingsdaten bleiben auf deinem Mac. [Datenschutz der App](../datenschutz-macos/README.md)
 
-- **Hell, dunkel und deine Farbe:** Wähle das Erscheinungsbild. Die Akzentfarbe übernimmt Ten Fingers aus deinen Systemeinstellungen.
-- **Gut lesbar:** Vergrößere die ganze App auf bis zu 200 % oder nur den Tipptext. Für ihn wählst du auch Schrift, Hervorhebung und eine von vier Cursorformen.
-- **Ohne Maus:** Die App lässt sich komplett mit der Tastatur bedienen. Maus und Trackpad stehen dir ebenfalls zur Verfügung.
-
-| Tastenkürzel | Wirkung |
-| --- | --- |
-| ⌘N | Neue Lektion oder neues Training anlegen |
-| ⌘Return | Neu starten oder wiederholen |
-| ⇧⌘Return | Nächste Lektion oder nächstes Training |
-| ⌘1 bis ⌘9 | Hilfen im Training ein- und ausschalten |
-| ⌘I | Punkte in der Statistik erklären |
-| ⌘+, ⌘− und ⌘0 | Ansicht vergrößern, verkleinern und zurücksetzen |
-
-## Einmal kaufen, privat trainieren
-
-Kein Abo, keine In-App-Käufe, keine Werbung. Du brauchst kein Benutzerkonto, und deine Trainingsdaten bleiben auf deinem Mac. [Datenschutz in der App](../datenschutz-macos/README.md).
-
-## Starte dein nächstes Training
-
-Für macOS 14 oder neuer. Installation und Updates erfolgen über den Mac App Store.
+Für macOS 14 oder neuer.
 
 [![Laden im Mac App Store](../assets/app-store-badge.svg)](https://apps.apple.com/de/app/ten-fingers/id6476569115?mt=12)
 
-[Noch Fragen? Hier findest du Unterstützung.](../support/README.md)
-
 ---
 
-[Impressum](../kontakt/README.md) · [Datenschutz Website](../datenschutzerklaerung/README.md) · [Datenschutz App](../datenschutz-macos/README.md) · [English](https://en.tenfingers.app/)
+[Impressum](../kontakt/README.md) · [Datenschutz Website](../datenschutzerklaerung/README.md) · [Datenschutz App](../datenschutz-macos/README.md) · [English](https://en.tenfingers.app/features/)

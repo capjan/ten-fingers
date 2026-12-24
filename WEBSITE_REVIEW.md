@@ -20,13 +20,27 @@
 | `de/kontakt/`, `en/contact/` | Contact details retained; aligned primary navigation order. |
 | German privacy pages and English privacy section | Removed absolute security guarantee, corrected app naming and outdated self-links, retained processing descriptions. |
 
+## Structure
+
+Both languages have the same structure, so a change on one side has an obvious counterpart on the other.
+
+| German | English | Content |
+| --- | --- | --- |
+| `grundlagen/` | `basics/` | Touch typing itself: home row, finger zones, Shift key, posture, practice plan. Useful without the app. |
+| `anleitung/` | `guide/` | How to use the app, one topic per page, with detail images. |
+| `features/` | `features/` | Short summary that links into the guide. Do not repeat instructions here. |
+
+The finger zones follow the app: German uses the ISO layout, English the US ANSI layout. Terms and button names follow the app in the respective language. The English site is written in American English, because Ten Typing Fingers is sold in the US store.
+
+Texts are plain and personal, without dashes and advertising phrases. `includes/abbreviations.md` holds the short explanations for WPM, ISO, and ANSI.
+
 ## Screenshot provenance
 
 App version 1.19.0, captured on 24 December 2026.
 
 The captures come from a separate demo copy of the app with its own identifier, settings, and invented sample data. Personal training data is not used. Training values illustrate the interface and are not performance promises.
 
-Final assets: four Light/Dark scene pairs per language. Both homepages present the four scenes in a theme-aware gallery. All sixteen PNGs show the complete native macOS window at 1200 × 900 points (2400 × 1800 pixels), with window controls, transparent corners, and no drop shadow. No cropping, recolouring, or reconstruction of the app content is applied.
+Final assets: four Light/Dark scene pairs per language. These sixteen PNGs show the complete native macOS window at 1200 × 900 points (2400 × 1800 pixels), with window controls, transparent corners, and no drop shadow. Twenty Light/Dark detail pairs per language are cropped from the same kind of capture, without scaling, recolouring, or reconstruction. Crop the typing line where it fades out by itself, so that no word is cut off. Both homepages lead with the detail image of hands and keyboard. The gallery below shows results, lessons, and timed practice. Keep images of different heights out of one gallery, because MDU reserves the height of the tallest one.
 
 Capture each scene in both appearances with the same state and framing, at 100% app zoom. The English site uses US lessons and the US keyboard layout, because Ten Typing Fingers is sold in the US store.
 
@@ -43,13 +57,21 @@ Run `dotnet tool restore`, then `dotnet mdu lint` and `dotnet mdu render` for bo
 
 In a browser, check explicit Light and Dark plus automatic appearance, the matching image in the lightbox, primary navigation, download links, and narrow layouts. A pair must display exactly one image in every appearance.
 
+## Check with every app release
+
+- Default settings, limits, and menu names in the guide.
+- Lesson names in the practice plan (`grundlagen/ueben`, `basics/how-to-practice`).
+- Number of languages and input sources (home, features, keyboard page) and the list of MacBook models.
+- Keyboard shortcuts, compared with the app.
+- Store links. Ten Typing Fingers is only available in the US, all other countries have Ten Fingers. A store link without a country code does not work.
+
 ## Completed checks
 
 Checked on 24 December 2026 with MDU 6.12.1:
 
 - Both MDU roots pass `lint`, `render`, and `check-site`.
-- Eight image pairs contain distinct Light and Dark PNGs with 2400 × 1800 pixels. Language, keyboard layout, and state match within each pair.
-- Browser checks cover the home and features pages, with explicit Light and Dark appearance across the two languages, at 1280 pixels and at 375 pixels without horizontal overflow.
-- Below about 1220 pixels, MDU shows the page navigation as a sidebar instead of tabs. This is unchanged from the previous version.
+- All pages were reviewed from five points of view: UI design, UX design, documentation, product ownership, and marketing. Statements about the app were compared with version 1.19.0.
+- Every page was loaded at 375 pixels to look for horizontal overflow. Selected pages were viewed at 1280 pixels and in both appearances.
+- Below about 1220 pixels, MDU shows the page navigation as a sidebar instead of tabs.
 
 Production deployment is handled by `.github/workflows/website-build.yml` after a push to `main`. The workflow renders both languages and atomically activates the release.
