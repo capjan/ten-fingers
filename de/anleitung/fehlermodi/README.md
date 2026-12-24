@@ -11,16 +11,16 @@ navigation:
 Ein Fehlermodus legt fest, was nach einem Tippfehler passiert. Das falsche Zeichen wird immer sofort rot. Den Rest entscheidest du beim Tippen oben rechts im Menü „Bei Fehler“ oder in der Menüleiste unter „Training“.
 
 ^^^
-![Geöffnetes Menü Bei Fehler mit sechs Einträgen von Freie Wahl bis Makellos](../../assets/error-menu-light.png#only-light){.image-frame .image-zoom-on width="189"}
-![Geöffnetes Menü Bei Fehler mit sechs Einträgen von Freie Wahl bis Makellos](../../assets/error-menu-dark.png#only-dark){.image-frame .image-zoom-on width="189"}
+![Geöffnetes Menü Bei Fehler mit sechs Einträgen von Fortsetzen bis Makellos](../../assets/error-menu-light.png#only-light){.image-frame .image-zoom-on width="189"}
+![Geöffnetes Menü Bei Fehler mit sechs Einträgen von Fortsetzen bis Makellos](../../assets/error-menu-dark.png#only-dark){.image-frame .image-zoom-on width="189"}
 ^^^ Das Menü „Bei Fehler“ in einer Lektion.
 
 | Modus | Was passiert | Passt, wenn du |
 | --- | --- | --- |
-| Freie Wahl | Du korrigierst den Fehler oder tippst weiter. | so üben willst, wie du sonst schreibst |
 | Fortsetzen | Der Fehler wird gezählt und es geht direkt weiter. | im Rhythmus bleiben willst |
 | Stoppen | Es geht erst weiter, wenn du die richtige Taste triffst. | neue Tasten lernst |
 | Korrektur | Du musst jeden Fehler mit der Rücktaste löschen. | das Korrigieren mitüben willst |
+| Freie Wahl | Du korrigierst den Fehler oder tippst weiter. | so üben willst, wie du sonst schreibst |
 | Wortgenau | Verlässt du ein falsches Wort, endet der Durchgang. | schon sicher tippst und sauberer werden willst |
 | Makellos | Beim ersten Fehler ist Schluss. | es wissen willst |
 

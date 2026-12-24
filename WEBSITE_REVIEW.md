@@ -48,6 +48,7 @@ Final assets: four Light/Dark scene pairs per language. These sixteen PNGs show 
 - Windows, menus, and dialogs get `.image-frame`. Keyboards, hands, the typing line, and cards have no frame. They sit directly on the page, because the page has the same background as the app. If the window color of the app changes, change `mdu.yml` and the captures together.
 - Crop the typing line where it fades out by itself, so that no word is cut off.
 - Check the PNG header after cropping. `sips` replaces the `sRGB` chunk with `gAMA` and `cHRM`, and browsers then show the background too dark. The files need the `sRGB` chunk.
+- Tables and lists next to a screenshot use the same order as the screenshot.
 - Set `width` to half the pixel width, so that details appear at the size they have in the app.
 
 Both homepages have one gallery. It starts with active practice, followed by results, lessons, and timed practice. Keep images of different heights out of one gallery, because MDU reserves the height of the tallest one.

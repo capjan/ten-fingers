@@ -39,12 +39,12 @@ Von den getippten Zeichen werden für jeden Fehler, den du stehen lässt, fünf 
 
 | Rang | ab Punkten | entspricht ohne offene Fehler |
 | --- | ---: | ---: |
-| Anfänger | 0 | |
-| Grundkenntnisse | 160 | 10 WPM |
-| Solide | 450 | 27 WPM |
-| Gut | 600 | 36 WPM |
-| Sehr Gut | 800 | 48 WPM |
 | Meister | 960 | 58 WPM |
+| Sehr Gut | 800 | 48 WPM |
+| Gut | 600 | 36 WPM |
+| Solide | 450 | 27 WPM |
+| Grundkenntnisse | 160 | 10 WPM |
+| Anfänger | 0 | |
 
 Oben unter „Statistik“ steht, wie viel Tempo dir bis zum nächsten Rang fehlt.
 

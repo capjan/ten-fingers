@@ -17,7 +17,7 @@ Die Einstellungen öffnest du mit ++cmd+comma++. Für den Tipptext gibt es dort 
 
 ## Darstellung
 
-- **Farbschema:** Hell, Dunkel oder Automatisch. „Automatisch“ richtet sich nach macOS.
+- **Farbschema:** Automatisch, Hell oder Dunkel. „Automatisch“ richtet sich nach macOS.
 - **Hintergrund abdimmen:** Beim Tippen tritt alles um den Text herum in den Hintergrund. Du wählst zwischen Aus, Leicht, Mittel und Stark.
 - **Erfolgsanimation:** hebt Verbesserungen in der Statistik kurz hervor.
 
@@ -28,8 +28,8 @@ Die Akzentfarbe übernimmt Ten Fingers aus den Systemeinstellungen von macOS.
 | Einstellung | Auswahl |
 | --- | --- |
 | Schrift der Tippzeile | SF Mono, SF Pro und die passenden Schriften auf deinem Mac |
-| Blickführung | Fokuspunkt oder Lesezeile mit 1, 2 oder 3 Zeilen |
 | Textgröße | Normal oder Groß |
+| Blickführung | Fokuspunkt oder Lesezeile mit 1, 2 oder 3 Zeilen |
 | Text hervorheben | der kommende oder der schon getippte Text |
 | Cursor | Block, Unterstrich, Linie oder Umriss |
 | Gleitender Cursor | an oder aus, wirkt in der Lesezeile |

@@ -17,7 +17,7 @@ Press ++cmd+comma++ to open the settings. There is a preview of the typing text,
 
 ## Appearance
 
-- **Theme:** Light, Dark, or Automatic. Automatic follows macOS.
+- **Theme:** Automatic, Light, or Dark. Automatic follows macOS.
 - **Background dimming:** While you type, everything around the text steps back. Choose Off, Light, Medium, or Strong.
 - **Success animation:** briefly highlights improvements in the statistics.
 
@@ -28,8 +28,8 @@ The app takes the accent color from the macOS System Settings.
 | Setting | Options |
 | --- | --- |
 | Typing line font | SF Mono, SF Pro, and the suitable fonts on your Mac |
-| Eye guidance | Focus point, or reading line with 1, 2, or 3 rows |
 | Text size | Normal or Large |
+| Eye guidance | Focus point, or reading line with 1, 2, or 3 rows |
 | Highlighted text | the upcoming or the typed text |
 | Cursor | Block, Underline, Line, or Outline |
 | Gliding cursor | on or off, applies to the reading line |

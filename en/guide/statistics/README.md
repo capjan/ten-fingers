@@ -39,12 +39,12 @@ For every error you leave in the text, five characters are subtracted from the o
 
 | Rank | Points needed | Speed with no uncorrected errors |
 | --- | ---: | ---: |
-| Beginner | 0 | |
-| Fundamentals | 160 | 10 WPM |
-| Advanced | 450 | 27 WPM |
-| Good | 600 | 36 WPM |
-| Very Good | 800 | 48 WPM |
 | Master | 960 | 58 WPM |
+| Very Good | 800 | 48 WPM |
+| Good | 600 | 36 WPM |
+| Advanced | 450 | 27 WPM |
+| Fundamentals | 160 | 10 WPM |
+| Beginner | 0 | |
 
 At the top, under Statistics, you can read how much speed you need for the next rank.
 

@@ -11,16 +11,16 @@ navigation:
 An error mode decides what happens after a typo. The wrong character always turns red right away. The rest is up to you. Choose a mode in the On Error menu at the top right of a lesson, or in the menu bar under Lesson.
 
 ^^^
-![Open On Error menu with six entries, including Free Choice and Flawless](../../assets/error-menu-light.png#only-light){.image-frame .image-zoom-on width="199"}
-![Open On Error menu with six entries, including Free Choice and Flawless](../../assets/error-menu-dark.png#only-dark){.image-frame .image-zoom-on width="199"}
+![Open On Error menu with six entries, from Continue to Flawless](../../assets/error-menu-light.png#only-light){.image-frame .image-zoom-on width="199"}
+![Open On Error menu with six entries, from Continue to Flawless](../../assets/error-menu-dark.png#only-dark){.image-frame .image-zoom-on width="199"}
 ^^^ The On Error menu in a lesson.
 
 | Mode | What happens | Good if you |
 | --- | --- | --- |
-| Free Choice | You fix the error or keep typing. | want to practice the way you normally write |
 | Continue | The error counts, and you go straight on. | want to keep your rhythm |
 | Stop | You can’t go on until you hit the right key. | are learning new keys |
 | Force Fix | You have to remove every error with the Delete key. | want to practice correcting, too |
+| Free Choice | You fix the error or keep typing. | want to practice the way you normally write |
 | Exact Words | Leaving a wrong word ends the session. | already type well and want to be more precise |
 | Flawless | The first error ends the session. | want a real challenge |
 
