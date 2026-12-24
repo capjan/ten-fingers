@@ -54,15 +54,6 @@ Outside the US, the app is called Ten Fingers. Look for that name in your Mac Ap
 
 </details>
 
-<details>
-<summary>How do I get a refund?</summary>
-
-Apple handles the purchase. You request a refund at [reportaproblem.apple.com](https://reportaproblem.apple.com), and Apple decides on it. Don’t wait too long. [Apple Support](https://support.apple.com/en-us/118223) explains the steps.
-
-If something doesn’t work, feel free to [write to me](../../support/README.md) first. It can often be fixed.
-
-</details>
-
 ## Keyboard
 
 <details>

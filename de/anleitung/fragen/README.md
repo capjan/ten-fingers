@@ -47,15 +47,6 @@ Auf jedem Mac mit macOS 14 oder neuer.
 
 </details>
 
-<details>
-<summary>Wie bekomme ich mein Geld zurück?</summary>
-
-Der Kauf läuft über Apple. Eine Rückerstattung beantragst du deshalb unter [reportaproblem.apple.com](https://reportaproblem.apple.com), und Apple entscheidet darüber. Warte damit nicht zu lange. Wie es geht, steht beim [Apple Support](https://support.apple.com/de-de/118223).
-
-Wenn etwas nicht funktioniert, [schreib mir](../../support/README.md) gern vorher. Oft lässt es sich lösen.
-
-</details>
-
 ## Tastatur
 
 <details>
