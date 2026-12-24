@@ -7,25 +7,21 @@ navigation:
   placement: top
 ---
 
-# 👋&ensp;Hallo, ich bin Jan
+# Hallo, ich bin Jan 👋
 
 ![Jan, Entwickler von Ten Fingers](assets/jan.png){.image-zoom-off width="96"}
 
-Ich wollte 10-Finger-Schreiben üben, und zwar mit einer nativen Mac-App, die sich auch so anfühlt: clean, minimalistisch und an meine Bedürfnisse anpassbar. Ohne Werbung und ohne Betteln um In-App-Käufe. Also habe ich Ten Fingers entwickelt.
+Ich wollte 10-Finger-Schreiben üben und habe mir dafür eine moderne, native Mac-App gewünscht, schlicht und anpassbar. Daraus ist Ten Fingers geworden.
 
 ## Was mir wichtig ist
 
-Eine ehrliche App, die eine Sache macht, aber dafür richtig. Sie spioniert dich nicht aus: Alles läuft lokal auf deinem Mac, ganz ohne Internet, und deine Trainingsdaten bleiben dort.
+Üben soll Spaß machen. Deshalb kümmert sich Ten Fingers nur um diese eine Sache, und die möchte ich so gut machen, wie ich kann. Ob du lieber die Tastatur oder die Maus benutzt, entscheidest du.
 
-Vor allem soll das Üben Spaß machen. Du kannst die App komplett mit der Tastatur bedienen, mit der Maus geht es genauso gut.
-
-Beim Üben steht der Text im Mittelpunkt. Bildschirmtastatur, Hände und Farben helfen dir am Anfang, später blendest du sie einfach aus. Die Statistik zeigt dir, woran du als Nächstes arbeiten kannst.
-
-Gestaltung, Entwicklung und Support mache ich selbst.
+Werbung und Betteln um In-App-Käufe mag ich selbst nicht, deshalb findest du hier beides nicht. Ausspioniert wirst du auch nicht: Es gibt keine Telemetrie, die App läuft ohne Internet, und deine Daten bleiben auf deinem Mac.
 
 ## Sag mir deine Meinung
 
-Fehlt dir etwas? Stört dich etwas? [Schreib mir](../support/README.md).
+Gestaltung, Entwicklung und Support mache ich selbst. Wenn dir etwas fehlt oder dich etwas stört, [schreib mir](../support/README.md) gern. Ich freue mich über jede Nachricht.
 
 ---
 

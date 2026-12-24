@@ -7,25 +7,21 @@ navigation:
   placement: top
 ---
 
-# 👋&ensp;Hi, I’m Jan
+# Hi, I’m Jan 👋
 
 ![Jan, developer of Ten Typing Fingers](assets/jan.png){.image-zoom-off width="96"}
 
-I wanted to practice touch typing with a native Mac app that feels like one: clean, minimal, and adaptable to my needs. No ads, and no begging for in-app purchases. So I built Ten Typing Fingers.
+I wanted to practice touch typing and wished for a modern, native Mac app, simple and adaptable. That’s how Ten Typing Fingers came about.
 
 ## What matters to me
 
-An honest app that does one thing and does it right. It doesn’t spy on you: everything runs locally on your Mac, with no internet connection needed, and your training data stays there.
+Practice should be fun. That’s why Ten Typing Fingers focuses on this one thing, and I try to do it as well as I can. Whether you use the keyboard or the mouse is up to you.
 
-Above all, practice should be fun. You can use the whole app from the keyboard, and it works just as well with the mouse.
-
-When you practice, the text comes first. The on-screen keyboard, hands, and colors help you in the beginning, and later you simply hide them. The statistics show you what to work on next.
-
-I do the design, development, and support myself.
+I don’t like ads or begging for in-app purchases myself, so you won’t find either here. Nobody is spying on you, either: there is no telemetry, the app works offline, and your data stays on your Mac.
 
 ## Tell me what you think
 
-Is something missing? Does something bother you? [Write to me](../support/README.md).
+I do the design, development, and support myself. If something is missing or bothers you, please [write to me](../support/README.md). I’m always happy to hear from you.
 
 ---
 
