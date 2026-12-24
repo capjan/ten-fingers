@@ -1,7 +1,6 @@
 ---
 title: Posture for typing
 description: How to sit comfortably when you type. Tips for your chair, arms, wrists, and breaks.
-icon: material-seat-outline
 navigation:
   title: Posture
   order: 40
@@ -33,8 +32,6 @@ Ten minutes a day is better than an hour on the weekend. Shake out your hands no
 If typing hurts, stop and change your posture. If the pain comes back, talk to a doctor.
 
 Next up: [how to practice](../how-to-practice/README.md).
-
-Ten Typing Fingers is a typing tutor for the Mac that you buy once: [see the features](../../features/README.md) or [go to the Mac App Store](https://apps.apple.com/us/app/ten-typing-fingers/id6483865396).
 
 ---
 

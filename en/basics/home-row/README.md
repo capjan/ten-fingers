@@ -1,7 +1,6 @@
 ---
 title: Home row position, where your fingers go when typing
 description: How to place your fingers on ASDF and JKL;, find the keys without looking, and return after every keystroke.
-icon: material-hand-back-right-outline
 navigation:
   title: Home row
   order: 10
@@ -12,8 +11,8 @@ navigation:
 The home row is where your fingers rest when they are not typing. Every keystroke starts here, and every finger comes back here.
 
 ^^^
-![On-screen keyboard with A S D F and J K L semicolon highlighted in four colors](../../assets/home-row-light.png#only-light){.image-frame .image-zoom-on width="838"}
-![On-screen keyboard with A S D F and J K L semicolon highlighted in four colors](../../assets/home-row-dark.png#only-dark){.image-frame .image-zoom-on width="838"}
+![On-screen keyboard with A S D F and J K L semicolon highlighted in four colors](../../assets/home-row-light.png#only-light){.image-zoom-on width="838"}
+![On-screen keyboard with A S D F and J K L semicolon highlighted in four colors](../../assets/home-row-dark.png#only-dark){.image-zoom-on width="838"}
 ^^^ The home row on a US keyboard. The same color marks the same finger on the left and right hand.
 
 | Finger | Left hand | Right hand |
@@ -46,11 +45,9 @@ If suddenly every letter comes out wrong, one hand has probably slipped over by 
 
 ## Practice with Ten Typing Fingers
 
-The first lesson, Basics 1, only uses these eight keys and the space bar. The app highlights the home row in color. Press ++cmd+5++ to turn the highlighting off when you no longer need it.
+The first lesson, Basics 1, only uses these eight keys and the space bar. [The app](../../features/README.md) highlights the home row in color. Press ++cmd+5++ to turn the highlighting off when you no longer need it.
 
 Next up: [finger zones](../finger-zones/README.md).
-
-Ten Typing Fingers is a typing tutor for the Mac that you buy once: [see the features](../../features/README.md) or [go to the Mac App Store](https://apps.apple.com/us/app/ten-typing-fingers/id6483865396).
 
 ---
 

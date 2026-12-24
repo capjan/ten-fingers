@@ -1,7 +1,6 @@
 ---
 title: Guide to Ten Typing Fingers
 description: How to use Ten Typing Fingers on your Mac. From your first lesson to timed practice and statistics, with pictures and all keyboard shortcuts.
-icon: material-book-open-variant
 navigation:
   title: Guide
   order: 8
@@ -10,29 +9,29 @@ navigation:
 
 # Guide
 
-This is where you find out what Ten Typing Fingers can do and where to find it. If you’ve just installed the app, start with [Getting started](getting-started/README.md). After that, just look things up when you need them.
+Just installed the app? Start with [Getting started](getting-started/README.md). After that, look things up when you need them.
 
 The guide describes the latest version. If something looks different on your Mac, get the update from the [Mac App Store](https://apps.apple.com/us/app/ten-typing-fingers/id6483865396).
 
 ## Practice
 
-- :material-rocket-launch-outline: [Getting started](getting-started/README.md): from installation to your first result.
-- :material-view-grid-outline: [Lessons](lessons/README.md): the course, and how to practice your own texts.
-- :material-timer-outline: [Timed practice](timed-practice/README.md): random words against the clock.
-- :material-chart-line: [Statistics](statistics/README.md): what the numbers mean.
-- :material-target: [Practice weak keys](statistics/README.md#practice-weak-keys): just the letters that give you trouble.
+- [Getting started](getting-started/README.md): from installation to your first result.
+- [Lessons](lessons/README.md): the course, and how to practice your own texts.
+- [Timed practice](timed-practice/README.md): random words against the clock.
+- [Statistics](statistics/README.md): what the numbers mean.
+- [Practice weak keys](statistics/README.md#practice-weak-keys): just the letters that give you trouble.
 
 ## Customize
 
-- :material-eye-outline: [Typing hints](typing-hints/README.md): keyboard, hands, finger zones, and eye guidance.
-- :material-shield-check-outline: [Error modes](error-modes/README.md): six rules from relaxed to strict.
-- :material-translate: [Languages and keyboards](keyboard/README.md): all supported layouts.
-- :material-tune: [Settings](settings/README.md): colors, font, cursor, and size.
+- [Typing hints](typing-hints/README.md): keyboard, hands, finger zones, and eye guidance.
+- [Error modes](error-modes/README.md): six rules from relaxed to strict.
+- [Languages and keyboards](keyboard/README.md): all supported layouts.
+- [Settings](settings/README.md): colors, font, cursor, and size.
 
 ## Look up
 
-- :material-keyboard-variant: [Keyboard shortcuts](shortcuts/README.md): all on one page.
-- :material-help-circle-outline: [Frequently asked questions](faq/README.md): short answers.
+- [Keyboard shortcuts](shortcuts/README.md): all on one page.
+- [Frequently asked questions](faq/README.md): short answers.
 
 ## Four terms
 

@@ -3,6 +3,8 @@
 ## Design decisions
 
 - Lead with the purpose of the app, a direct Mac App Store link, and a real product screenshot.
+- Follow the design of the app: a calm surface, one accent color, few elements, exact edges. `mdu.yml` uses the window and text colors of the app (`#ffffff` and `#1d1d1f`, `#262626` and `#edeef0`). The accent is slightly darker or lighter than in the app, so that links stay readable.
+- No animated banner and no decorative icons. Show a complete window only where the page is about that window. Everywhere else, show the detail that the text is about.
 - Explain the same workflow in German and English: choose a lesson or timed practice, practise with keyboard hints, review results.
 - Replace decorative illustrations and developer-facing Xcode captures with current product views. Privacy and distribution claims are explained in text.
 - Keep the existing page URLs and the local MDU workflow. Use built-in navigation and theme handling rather than introducing another site framework. Move legal links into a consistent footer so they do not create a documentation sidebar on desktop.
@@ -14,7 +16,7 @@
 | Pages | Changes |
 | --- | --- |
 | `de/README.md`, `en/README.md` | Clear value proposition, visible download link, product preview, concise benefits, macOS requirement, language link. |
-| `de/features/`, `en/features/` | Matching training walkthroughs, four product scenes, optional hints, keyboard navigation, appearance, and local storage. |
+| `de/features/`, `en/features/` | Short summary with one detail image per topic, keyboard navigation, appearance, and local storage. |
 | `de/support/`, `en/support/` | Direct email contact, useful bug-report details, public GitHub feedback, privacy reminder. |
 | `de/team/`, `en/story/` | Short first-person account; no speculative release promises. Existing URLs retained. |
 | `de/kontakt/`, `en/contact/` | Contact details retained; aligned primary navigation order. |
@@ -40,7 +42,15 @@ App version 1.19.0, captured on 24 December 2026.
 
 The captures come from a separate demo copy of the app with its own identifier, settings, and invented sample data. Personal training data is not used. Training values illustrate the interface and are not performance promises.
 
-Final assets: four Light/Dark scene pairs per language. These sixteen PNGs show the complete native macOS window at 1200 × 900 points (2400 × 1800 pixels), with window controls, transparent corners, and no drop shadow. Twenty Light/Dark detail pairs per language are cropped from the same kind of capture, without scaling, recolouring, or reconstruction. Crop the typing line where it fades out by itself, so that no word is cut off. Both homepages lead with the detail image of hands and keyboard. The gallery below shows results, lessons, and timed practice. Keep images of different heights out of one gallery, because MDU reserves the height of the tallest one.
+Final assets: four Light/Dark scene pairs per language. These sixteen PNGs show the complete native macOS window at 1200 × 900 points (2400 × 1800 pixels), with window controls, transparent corners, and no drop shadow. The Light/Dark detail pairs are cropped from the same kind of capture, without scaling, recoloring, or reconstruction.
+
+- Cut menus, dialogs, and cards exactly at their own edge, with the same rectangle in both appearances. Never cut through a menu or a keyboard.
+- Windows, menus, and dialogs get `.image-frame`. Keyboards, hands, the typing line, and cards have no frame. They sit directly on the page, because the page has the same background as the app. If the window color of the app changes, change `mdu.yml` and the captures together.
+- Crop the typing line where it fades out by itself, so that no word is cut off.
+- Check the PNG header after cropping. `sips` replaces the `sRGB` chunk with `gAMA` and `cHRM`, and browsers then show the background too dark. The files need the `sRGB` chunk.
+- Set `width` to half the pixel width, so that details appear at the size they have in the app.
+
+Both homepages have one gallery. It starts with active practice, followed by results, lessons, and timed practice. Keep images of different heights out of one gallery, because MDU reserves the height of the tallest one.
 
 Capture each scene in both appearances with the same state and framing, at 100% app zoom. The English site uses US lessons and the US keyboard layout, because Ten Typing Fingers is sold in the US store.
 

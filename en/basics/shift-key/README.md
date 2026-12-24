@@ -1,7 +1,6 @@
 ---
 title: Typing capitals, symbols, and accents
 description: Type capital letters with the correct hand, find symbols on a US Mac keyboard, and add accents.
-icon: material-apple-keyboard-shift
 navigation:
   title: Shift key
   order: 30
@@ -14,8 +13,8 @@ navigation:
 One hand holds Shift while the other types the letter. For a capital T, your right little finger holds Shift and your left index finger presses T. For a capital P, it’s the other way around.
 
 ^^^
-![Keyboard at the letter T with the right Shift key and the T key highlighted](../../assets/shift-key-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Keyboard at the letter T with the right Shift key and the T key highlighted](../../assets/shift-key-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Keyboard at the letter T with the right Shift key and the T key highlighted](../../assets/shift-key-light.png#only-light){.image-zoom-on width="960"}
+![Keyboard at the letter T with the right Shift key and the T key highlighted](../../assets/shift-key-dark.png#only-dark){.image-zoom-on width="960"}
 ^^^ Capital T: hold on the right, type on the left.
 
 Step by step:
@@ -48,11 +47,9 @@ On the US layout, you type accents with the Option key. For é, press ++option+e
 
 ## Practice with Ten Typing Fingers
 
-Capital letters start with Basics 8 in the US course. The app shows both fingers, the one for Shift and the one for the letter.
+Capital letters start with Basics 8 in the US course. [The app](../../features/README.md) shows both fingers, the one for Shift and the one for the letter.
 
 For symbols, it’s worth creating [your own lesson](../../guide/lessons/README.md#your-own-lessons), for example with email addresses or a bit of source code.
-
-Ten Typing Fingers is a typing tutor for the Mac that you buy once: [see the features](../../features/README.md) or [go to the Mac App Store](https://apps.apple.com/us/app/ten-typing-fingers/id6483865396).
 
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Timed practice in Ten Typing Fingers
 description: Type random words against the clock. Choose the duration and text options, and create your own word lists.
-icon: material-timer-outline
 navigation:
   title: Timed practice
   order: 30
@@ -27,12 +26,7 @@ If you’re not sure, take Top 200. You need these words in almost every text.
 
 ## Duration and text options
 
-You set both in the menu at the top right while the practice cards are showing.
-
-^^^
-![Open menu with the durations 30 seconds and 1, 2, and 5 minutes](../../assets/training-options-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Open menu with the durations 30 seconds and 1, 2, and 5 minutes](../../assets/training-options-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ Choose from 30 seconds to 5 minutes. The text options are next to it.
+A session takes 30 seconds, 1, 2, or 5 minutes. You set the duration and the text options at the top right while the practice cards are showing.
 
 | Text option | What it does |
 | --- | --- |
@@ -49,8 +43,8 @@ Every combination of practice, duration, and options has its own statistics. A s
 3. Enter a name, a description, and your words. Separate them with spaces or line breaks.
 
 ^^^
-![New Practice dialog with a name, a description, and a list of words about space](../../assets/own-training-light.png#only-light){.image-frame .image-zoom-on width="950"}
-![New Practice dialog with a name, a description, and a list of words about space](../../assets/own-training-dark.png#only-dark){.image-frame .image-zoom-on width="950"}
+![New Practice dialog with a name, a description, and a list of words about space](../../assets/own-training-light.png#only-light){.image-frame .image-zoom-on width="720"}
+![New Practice dialog with a name, a description, and a list of words about space](../../assets/own-training-dark.png#only-dark){.image-frame .image-zoom-on width="720"}
 ^^^ Your own word list, here with words about space.
 
 Two different words are enough, and 5,000 is the limit. If your keyboard can’t type a character, the app simply leaves out the words that contain it.

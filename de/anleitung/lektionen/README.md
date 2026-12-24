@@ -1,7 +1,6 @@
 ---
 title: Lektionen in Ten Fingers
 description: Den Kurs durcharbeiten, Lektionen starten und wiederholen, eigene Lektionen mit eigenen Texten anlegen, bearbeiten und löschen.
-icon: material-view-grid-outline
 navigation:
   title: Lektionen
   order: 20

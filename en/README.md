@@ -11,35 +11,24 @@ page:
   pagination: false
 ---
 
-# How you practice
-
-```hero
-title: Learn touch typing on your Mac
-text: A typing tutor for beginners and for anyone breaking old habits. See which finger comes next while you type, and which keys still need work when you are done.
-effect: flow
-width: full
-align: center
-height: 420
-speed: 0
-colors:
-  accent: "#4b8fff"
-actions:
-  - text: Download on the Mac App Store
-    link: https://apps.apple.com/us/app/ten-typing-fingers/id6483865396
-```
-
-For macOS 14 or later · Buy once: no subscription, no in-app purchases, no ads · Training data stays on your Mac
-
 <div align="center">
 
-^^^
-![Hands, typing line, and on-screen keyboard, the next key and the matching finger are colored](assets/next-finger-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Hands, typing line, and on-screen keyboard, the next key and the matching finger are colored](assets/next-finger-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ While you type, you see the next key and the finger that goes with it.
+# Learn touch typing on your Mac
+
+A typing tutor for beginners and for anyone breaking old habits.<br>See which finger comes next while you type, and which keys still need work when you are done.
+
+[![Download on the Mac App Store](assets/app-store-badge.svg)](https://apps.apple.com/us/app/ten-typing-fingers/id6483865396)
+
+Buy once. No subscription, no in-app purchases, no ads. For macOS 14 or later.
 
 </div>
 
 <div class="image-gallery">
+
+^^^
+![A lesson in progress with text, hands, and a color-coded on-screen keyboard](assets/typing-training-light.png#only-light){.image-frame .image-zoom-on width="960"}
+![A lesson in progress with text, hands, and a color-coded on-screen keyboard](assets/typing-training-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+^^^ While you type, you see the next key and the finger that goes with it.
 
 ^^^
 ![Statistics with speed, accuracy, typing errors per key, and a chart](assets/training-results-light.png#only-light){.image-frame .image-zoom-on width="960"}
@@ -58,6 +47,8 @@ For macOS 14 or later · Buy once: no subscription, no in-app purchases, no ads 
 
 </div>
 
+<div style="max-width: 940px; margin: 0 auto">
+
 ## What you can do with it
 
 - **Start from scratch:** The course goes from the home row to punctuation and numbers.
@@ -67,21 +58,17 @@ For macOS 14 or later · Buy once: no subscription, no in-app purchases, no ads 
 
 ## Made for the Mac
 
-Ten Typing Fingers is a real Mac app. Use it with the keyboard, a mouse, or a trackpad, in light or dark mode, and as large as you need. There are lessons in 19 languages and for 35 input sources. The on-screen keyboard looks like your MacBook or Magic Keyboard.
+Ten Typing Fingers is a real Mac app. Use it with the keyboard, a mouse, or a trackpad, in light or dark mode, and as large as you need. There are lessons in 19 languages and for 35 input sources. [All features](features/README.md)
 
-You don’t need an account, and your results stay on your Mac. [More about privacy](privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/README.md). I do the development and the support myself. [About the app](story/README.md).
-
-[![Download on the Mac App Store](assets/app-store-badge.svg)](https://apps.apple.com/us/app/ten-typing-fingers/id6483865396)
+You don’t need an account, and your results stay on your Mac. [More about privacy](privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/README.md)
 
 Outside the US, the app is called Ten Fingers. Look for that name in your Mac App Store, or see [Ten Fingers in the UK store](https://apps.apple.com/gb/app/ten-fingers/id6476569115?mt=12).
 
-## Where to go from here
+## New here?
 
-- :material-rocket-launch-outline: [Just installed it?](guide/getting-started/README.md) Get to your first result in a few minutes.
-- :material-school-outline: [Basics](basics/README.md): home row, finger zones, and a practice plan, with or without the app.
-- :material-star-outline: [Features](features/README.md): a short summary of what the app can do.
-- :material-book-open-variant: [Guide](guide/README.md): everything about the app, step by step with pictures.
-- :material-help-circle-outline: [Frequently asked questions](guide/faq/README.md) about buying, data, and keyboards.
+[Getting started](guide/getting-started/README.md) takes you to your first result in a few minutes. The [basics](basics/README.md) explain where your fingers go and how to practice, with or without the app.
+
+</div>
 
 ---
 

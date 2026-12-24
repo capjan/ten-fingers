@@ -1,7 +1,6 @@
 ---
 title: Haltung beim Tippen
 description: So sitzt du beim 10-Finger-Schreiben bequem. Tipps zu Stuhl, Armen, Handgelenken und Pausen.
-icon: material-seat-outline
 navigation:
   title: Haltung
   order: 40
@@ -33,8 +32,6 @@ Die Tasten brauchen wenig Druck. Tippe kurz und locker, statt sie bis zum Anschl
 Tut dir beim Tippen etwas weh, hör auf und ändere deine Haltung. Kommen die Schmerzen wieder, sprich mit einer Ärztin oder einem Arzt.
 
 Weiter geht es mit [Richtig üben](../ueben/README.md).
-
-Ten Fingers ist ein Tipptrainer für den Mac, den du einmal kaufst: [Funktionen ansehen](../../features/README.md) oder [zum Mac App Store](https://apps.apple.com/de/app/ten-fingers/id6476569115?mt=12).
 
 ---
 

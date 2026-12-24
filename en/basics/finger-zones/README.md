@@ -1,7 +1,6 @@
 ---
 title: Finger placement on the keyboard, which finger for which key
 description: Typing finger placement on a US QWERTY keyboard. Which finger types which key, with a picture and tables.
-icon: material-gesture-tap
 navigation:
   title: Finger zones
   order: 20
@@ -12,8 +11,8 @@ navigation:
 A finger zone is the group of keys that one finger takes care of. The zones run diagonally because the rows of keys are offset from one another.
 
 ^^^
-![On-screen keyboard with a colored outline around the zone of each finger](../../assets/finger-zones-light.png#only-light){.image-frame .image-zoom-on width="838"}
-![On-screen keyboard with a colored outline around the zone of each finger](../../assets/finger-zones-dark.png#only-dark){.image-frame .image-zoom-on width="838"}
+![On-screen keyboard with a colored outline around the zone of each finger](../../assets/finger-zones-light.png#only-light){.image-zoom-on width="838"}
+![On-screen keyboard with a colored outline around the zone of each finger](../../assets/finger-zones-dark.png#only-dark){.image-zoom-on width="838"}
 ^^^ Each color stands for one finger: yellow for the little finger, red for the ring finger, green for the middle finger, blue for the index finger.
 
 ## Left hand
@@ -50,16 +49,9 @@ For letters, yes, at least while you are learning. If a letter comes sometimes f
 
 ## Practice with Ten Typing Fingers
 
-^^^
-![Typing line with hands above and the keyboard below, one key and the matching finger are colored](../../assets/next-finger-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Typing line with hands above and the keyboard below, one key and the matching finger are colored](../../assets/next-finger-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ During a lesson you see which finger comes next and where it goes.
-
-The course goes row by row: first the home row, then the top row, and finally the bottom row. Each zone gains keys as you go. Press ++cmd+7++ to switch between no zones, all zones, and only the current one.
+The course in [Ten Typing Fingers](../../features/README.md) goes row by row: first the home row, then the top row, and finally the bottom row. Each zone gains keys as you go. Press ++cmd+7++ to switch between no zones, all zones, and only the current one.
 
 Later, the [distribution of typing errors](../../guide/statistics/README.md#distribution-of-typing-errors) tells you which fingers are still unsure.
-
-Ten Typing Fingers is a typing tutor for the Mac that you buy once: [see the features](../../features/README.md) or [go to the Mac App Store](https://apps.apple.com/us/app/ten-typing-fingers/id6483865396).
 
 ---
 

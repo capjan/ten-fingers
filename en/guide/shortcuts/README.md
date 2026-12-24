@@ -1,7 +1,6 @@
 ---
 title: Keyboard shortcuts in Ten Typing Fingers
 description: All keyboard shortcuts of Ten Typing Fingers for the overview, lessons, statistics, and chart.
-icon: material-keyboard-variant
 navigation:
   title: Keyboard shortcuts
   order: 90

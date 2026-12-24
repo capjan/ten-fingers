@@ -1,7 +1,6 @@
 ---
 title: 10-Finger-Schreiben richtig üben
 description: Erst genau, dann schnell. Ein einfacher Übungsplan, was WPM bedeutet und was hilft, wenn es nicht vorangeht.
-icon: material-calendar-check-outline
 navigation:
   title: Richtig üben
   order: 50
@@ -47,8 +46,6 @@ Irgendwann musst du auch außerhalb der App mit zehn Fingern schreiben, sonst ü
 - **Die Fehler werden mehr.** Du bist zu schnell. Nimm bewusst Tempo heraus oder stelle den [Fehlermodus](../../anleitung/fehlermodi/README.md) auf „Stoppen“.
 - **Du schaust immer noch auf die Tasten.** Lege ein Tuch über deine Hände oder blende in Ten Fingers die [Tastenbeschriftung](../../anleitung/tipphilfen/README.md#blind-tippen-lernen) aus.
 - **Die Lust fehlt.** Tippe etwas, das dich interessiert. Liedtexte, ein Rezept oder ein [eigenes Training](../../anleitung/trainings/README.md#eigenes-training-anlegen) mit Wörtern aus deinem Hobby.
-
-Ten Fingers ist ein Tipptrainer für den Mac, den du einmal kaufst: [Funktionen ansehen](../../features/README.md) oder [zum Mac App Store](https://apps.apple.com/de/app/ten-fingers/id6476569115?mt=12).
 
 ---
 

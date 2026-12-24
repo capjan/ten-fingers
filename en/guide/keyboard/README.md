@@ -1,7 +1,6 @@
 ---
 title: Languages and keyboards in Ten Typing Fingers
 description: 35 input sources, lessons in 19 languages, ANSI and ISO. How to set up the right keyboard in Ten Typing Fingers.
-icon: material-translate
 navigation:
   title: Languages and keyboards
   order: 70
@@ -16,8 +15,8 @@ For the hints to be right, the app needs to know what is printed on your keys an
 It’s set to Automatic at first. The app then uses the layout you’ve selected in macOS and follows along when you change it there. You can also pick a fixed input source.
 
 ^^^
-![Open input source menu, grouped by language](../../assets/input-sources-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Open input source menu, grouped by language](../../assets/input-sources-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Open input source menu, grouped by language](../../assets/input-sources-light.png#only-light){.image-frame .image-zoom-on width="272"}
+![Open input source menu, grouped by language](../../assets/input-sources-dark.png#only-dark){.image-frame .image-zoom-on width="272"}
 ^^^ The layouts are grouped by language.
 
 The course changes with the input source. With a Spanish layout, you get Spanish lessons and words, with separate results. British, Irish, and Australian layouts come with British spelling, US layouts with American spelling.

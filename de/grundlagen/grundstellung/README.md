@@ -1,7 +1,6 @@
 ---
 title: Grundstellung auf der Tastatur beim 10-Finger-Schreiben
 description: So legst du die Finger auf ASDF und JKLÖ, findest die Tasten ohne hinzusehen und kehrst nach jedem Anschlag zurück.
-icon: material-hand-back-right-outline
 navigation:
   title: Grundstellung
   order: 10
@@ -12,8 +11,8 @@ navigation:
 Die Grundstellung ist der Platz, an dem deine Finger liegen, wenn sie gerade nichts tippen. Von hier startet jeder Anschlag, und hierher kehrt jeder Finger zurück.
 
 ^^^
-![Bildschirmtastatur, auf der A S D F und J K L Ö in vier Farben markiert sind](../../assets/home-row-light.png#only-light){.image-frame .image-zoom-on width="838"}
-![Bildschirmtastatur, auf der A S D F und J K L Ö in vier Farben markiert sind](../../assets/home-row-dark.png#only-dark){.image-frame .image-zoom-on width="838"}
+![Bildschirmtastatur, auf der A S D F und J K L Ö in vier Farben markiert sind](../../assets/home-row-light.png#only-light){.image-zoom-on width="838"}
+![Bildschirmtastatur, auf der A S D F und J K L Ö in vier Farben markiert sind](../../assets/home-row-dark.png#only-dark){.image-zoom-on width="838"}
 ^^^ Die Grundstellung auf einer deutschen Tastatur. Gleiche Farben stehen für den gleichen Finger der linken und rechten Hand.
 
 | Finger | Linke Hand | Rechte Hand |
@@ -46,11 +45,9 @@ Vertippst du dich plötzlich bei jedem Zeichen, ist vermutlich eine Hand um eine
 
 ## Mit Ten Fingers üben
 
-Die erste Lektion „Basis 1“ benutzt nur diese acht Tasten und die Leertaste. In der Lektion markiert Ten Fingers die Grundstellung farbig. Mit ++cmd+5++ schaltest du die Markierung aus, wenn du sie nicht mehr brauchst.
+Die erste Lektion „Basis 1“ benutzt nur diese acht Tasten und die Leertaste. In der Lektion markiert [Ten Fingers](../../features/README.md) die Grundstellung farbig. Mit ++cmd+5++ schaltest du die Markierung aus, wenn du sie nicht mehr brauchst.
 
 Weiter geht es mit den [Fingerzonen](../fingerzonen/README.md).
-
-Ten Fingers ist ein Tipptrainer für den Mac, den du einmal kaufst: [Funktionen ansehen](../../features/README.md) oder [zum Mac App Store](https://apps.apple.com/de/app/ten-fingers/id6476569115?mt=12).
 
 ---
 

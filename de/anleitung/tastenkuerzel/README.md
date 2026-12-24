@@ -1,7 +1,6 @@
 ---
 title: Tastenkürzel in Ten Fingers
 description: Alle Tastenkürzel von Ten Fingers für Übersicht, Training, Statistik und Diagramm auf einen Blick.
-icon: material-keyboard-variant
 navigation:
   title: Tastenkürzel
   order: 90

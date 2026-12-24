@@ -1,7 +1,6 @@
 ---
 title: Lessons in Ten Typing Fingers
 description: Work through the course, start and repeat lessons, and create, edit, or delete lessons with your own texts.
-icon: material-view-grid-outline
 navigation:
   title: Lessons
   order: 20

@@ -1,7 +1,6 @@
 ---
 title: How to practice touch typing
 description: Accuracy first, speed later. A simple practice plan, what WPM means, and what helps when you get stuck.
-icon: material-calendar-check-outline
 navigation:
   title: How to practice
   order: 50
@@ -45,8 +44,6 @@ At some point you have to touch type outside the app as well, or you’ll be tra
 - **You make more and more errors.** You’re going too fast. Slow down on purpose, or set the [error mode](../../guide/error-modes/README.md) to Stop.
 - **You still look at the keys.** Put a cloth over your hands, or hide the [key labels](../../guide/typing-hints/README.md#practice-without-looking) in the app.
 - **You’re bored.** Type something you care about. Lyrics, a recipe, or [your own practice](../../guide/timed-practice/README.md#create-your-own-practice) with words from your hobby.
-
-Ten Typing Fingers is a typing tutor for the Mac that you buy once: [see the features](../../features/README.md) or [go to the Mac App Store](https://apps.apple.com/us/app/ten-typing-fingers/id6483865396).
 
 ---
 

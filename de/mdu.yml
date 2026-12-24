@@ -4,9 +4,13 @@ site:
   favicon: assets/app-icon.png
   colors:
     light:
+      background: "#ffffff"
+      text: "#1d1d1f"
       primary: "#0066cc"
     dark:
-      primary: "#0a84ff"
+      background: "#262626"
+      text: "#edeef0"
+      primary: "#409cff"
   attribution:
     visible: false
 content:

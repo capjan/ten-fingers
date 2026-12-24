@@ -1,6 +1,5 @@
 ---
 title: Tipptrainer für den Mac, alle Funktionen | Ten Fingers
-icon: material-star-outline
 description: Was der Tipptrainer Ten Fingers kann. Lektionen, Trainings auf Zeit, Fingerzonen, schwache Tasten üben und Statistik.
 navigation:
   title: Funktionen
@@ -10,79 +9,65 @@ navigation:
 
 # Was Ten Fingers kann
 
-Ten Fingers ist ein Tipptrainer für den Mac, den du einmal kaufst. Du bekommst ihn im [Mac App Store](https://apps.apple.com/de/app/ten-fingers/id6476569115?mt=12). Hier steht das Wichtigste in Kürze. Wie du etwas benutzt, erklärt die [Anleitung](../anleitung/README.md).
+Das Wichtigste in Kürze. Wie du etwas benutzt, erklärt die [Anleitung](../anleitung/README.md).
+
+## Hilfen beim Tippen
+
+^^^
+![Hände, Tippzeile und Bildschirmtastatur, die nächste Taste und der passende Finger sind farbig](../assets/next-finger-light.png#only-light){.image-zoom-on width="960"}
+![Hände, Tippzeile und Bildschirmtastatur, die nächste Taste und der passende Finger sind farbig](../assets/next-finger-dark.png#only-dark){.image-zoom-on width="960"}
+^^^ Du siehst die nächste Taste, den Finger dazu und den Weg dorthin.
+
+Die Hände zeigen den richtigen Finger, auch für die Umschalttaste. Der Text läuft an einem festen Fokuspunkt vorbei oder steht zeilenweise in der Lesezeile. Jede Hilfe lässt sich einzeln ausblenden, bis du blind tippst.
+
+[Mehr über die Hilfen](../anleitung/tipphilfen/README.md)
 
 ## Lektionen
 
 ^^^
-![Lektionsübersicht mit Tastaturvorschau und bisherigen Ergebnissen](../assets/lesson-selection-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Lektionsübersicht mit Tastaturvorschau und bisherigen Ergebnissen](../assets/lesson-selection-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ Alle Lektionen sind von Anfang an offen.
+![Karte der ersten Lektion mit kleiner Tastatur, Tempo, Genauigkeit und Rang](../assets/lesson-card-light.png#only-light){.image-zoom-on width="374"}
+![Karte der ersten Lektion mit kleiner Tastatur, Tempo, Genauigkeit und Rang](../assets/lesson-card-dark.png#only-dark){.image-zoom-on width="374"}
+^^^ Jede Karte zeigt die geübten Tasten, dein Tempo, deine Genauigkeit und deinen Rang.
 
-- Ein Kurs von der Grundstellung bis zu Satzzeichen, Zahlen und Programmierbegriffen
-- Eigene Lektionen mit deinen Texten, auch mit Tabulatoren und Zeilenumbrüchen
-- Lektionen in 19 Sprachen
+Der Kurs führt von der Grundstellung bis zu Satzzeichen, Zahlen und Programmierbegriffen, in 19 Sprachen. Alle Lektionen sind von Anfang an offen. Eigene Texte übst du genauso, auch mit Tabulatoren und Zeilenumbrüchen.
 
 [Mehr über Lektionen](../anleitung/lektionen/README.md)
 
 ## Trainings auf Zeit
 
 ^^^
-![Übersicht der Trainings mit Themen, Tempo und Verlauf](../assets/timed-training-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Übersicht der Trainings mit Themen, Tempo und Verlauf](../assets/timed-training-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Karte des Trainings Top 200 mit Tempo, Verlauf, Genauigkeit und Rang](../assets/practice-card-light.png#only-light){.image-zoom-on width="374"}
+![Karte des Trainings Top 200 mit Tempo, Verlauf, Genauigkeit und Rang](../assets/practice-card-dark.png#only-dark){.image-zoom-on width="374"}
 ^^^ Jedes Training zieht bei jedem Start neue Wörter.
 
-- 30 Sekunden, 1, 2 oder 5 Minuten
-- Die häufigsten Wörter deiner Sprache oder eines von sechs Themen
-- Eigene Trainings mit bis zu 5.000 Wörtern
-- Auf Wunsch mit Satzzeichen, mit Zahlen oder ganz in Kleinbuchstaben
+Du tippst 30 Sekunden, 1, 2 oder 5 Minuten lang die häufigsten Wörter deiner Sprache, eines von sechs Themen oder eine eigene Liste mit bis zu 5.000 Wörtern. Satzzeichen, Zahlen und Großbuchstaben schaltest du dazu oder weg.
 
 [Mehr über Trainings](../anleitung/trainings/README.md)
-
-## Hilfen beim Tippen
-
-^^^
-![Hände, Tippzeile und Bildschirmtastatur, die nächste Taste und der passende Finger sind farbig](../assets/next-finger-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Hände, Tippzeile und Bildschirmtastatur, die nächste Taste und der passende Finger sind farbig](../assets/next-finger-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ Du siehst die nächste Taste, den Finger dazu und den Weg dorthin.
-
-- Bildschirmtastatur mit Grundstellung und Fingerzonen
-- Hände, die den richtigen Finger zeigen, auch für die Umschalttaste
-- Text am festen Fokuspunkt oder zeilenweise in der Lesezeile
-- Alles einzeln ausblendbar, bis du blind tippst
-- Pause von Hand oder automatisch, wenn du aufhörst zu tippen
-
-[Mehr über die Hilfen](../anleitung/tipphilfen/README.md)
-
-## Sechs Fehlermodi
-
-Von „Freie Wahl“, bei der du selbst entscheidest, ob du korrigierst, bis „Makellos“, wo der erste Fehler den Durchgang beendet. [Alle sechs im Vergleich](../anleitung/fehlermodi/README.md)
 
 ## Statistik
 
 ^^^
-![Statistik mit Kennzahlen, Tippfehlerverteilung und Verlauf](../assets/training-results-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Statistik mit Kennzahlen, Tippfehlerverteilung und Verlauf](../assets/training-results-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Vier Karten mit Geschwindigkeit, Genauigkeit, Fehlern und Punkten, jeweils mit einer kleinen Kurve](../assets/key-figures-light.png#only-light){.image-zoom-on width="1161"}
+![Vier Karten mit Geschwindigkeit, Genauigkeit, Fehlern und Punkten, jeweils mit einer kleinen Kurve](../assets/key-figures-dark.png#only-dark){.image-zoom-on width="1161"}
 ^^^ Tempo, Genauigkeit, Fehler und Punkte, jeweils mit Verlauf und Bestwert.
 
-- Tippfehler je Taste, dazu die Tasten, die du oft verwechselst
-- Schwache Tasten üben: eine Taste auswählen oder „Schwachstellen üben“ die schwächsten Buchstaben suchen lassen
-- Ränge vom Anfänger bis zum Meister, mit dem fehlenden Tempo bis zum nächsten
-- Tempo und Fehler im zeitlichen Verlauf, zum Hineinzoomen
-- Gesamtstatistik über alle Durchgänge
+Du siehst die Tippfehler je Taste, die Tasten, die du oft verwechselst, und dein Tempo im zeitlichen Verlauf. „Schwachstellen üben“ sucht dir die schwächsten Buchstaben heraus. Die Ränge gehen vom Anfänger bis zum Meister.
 
 [Mehr über die Statistik](../anleitung/statistik/README.md)
+
+## Sechs Fehlermodi
+
+Bei „Freie Wahl“ entscheidest du selbst, ob du korrigierst. Bei „Makellos“ beendet der erste Fehler den Durchgang. [Alle sechs im Vergleich](../anleitung/fehlermodi/README.md)
 
 ## Tastatur und Darstellung
 
 - 35 Eingabequellen, darunter Dvorak und Colemak, automatisch erkannt
 - MacBook oder Magic Keyboard, ISO oder ANSI
 - Oberfläche auf Deutsch, Englisch, Dänisch, Französisch, Spanisch, Italienisch, Niederländisch und Portugiesisch
-- Hell, dunkel und in deiner Akzentfarbe
-- Größe der App von 80 bis 200 Prozent, Schrift und Cursor frei wählbar
-- Komplett ohne Maus bedienbar, siehe [Tastenkürzel](../anleitung/tastenkuerzel/README.md)
+- Hell, dunkel und in deiner Akzentfarbe, Größe von 80 bis 200 Prozent
+- Komplett ohne Maus bedienbar
 
-[Alle Sprachen und Tastaturen](../anleitung/tastatur/README.md) · [Einstellungen](../anleitung/einstellungen/README.md)
+[Sprachen und Tastaturen](../anleitung/tastatur/README.md) · [Einstellungen](../anleitung/einstellungen/README.md) · [Tastenkürzel](../anleitung/tastenkuerzel/README.md)
 
 ## Preis und Datenschutz
 

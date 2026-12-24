@@ -1,7 +1,6 @@
 ---
 title: Trainings auf Zeit in Ten Fingers
 description: Mit zufälligen Wörtern gegen die Uhr tippen. Dauer und Textoptionen wählen und eigene Wortlisten anlegen.
-icon: material-timer-outline
 navigation:
   title: Trainings auf Zeit
   order: 30
@@ -27,12 +26,7 @@ Wenn du unsicher bist, nimm Top 200. Diese Wörter brauchst du in fast jedem Tex
 
 ## Dauer und Textoptionen
 
-Beides stellst du im Menü oben rechts ein, solange die Trainings zu sehen sind.
-
-^^^
-![Geöffnetes Menü mit den Trainingsdauern 30 Sekunden, 1, 2 und 5 Minuten](../../assets/training-options-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Geöffnetes Menü mit den Trainingsdauern 30 Sekunden, 1, 2 und 5 Minuten](../../assets/training-options-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ Die Dauer reicht von 30 Sekunden bis 5 Minuten. Daneben liegen die Textoptionen.
+Ein Training dauert 30 Sekunden, 1, 2 oder 5 Minuten. Dauer und Textoptionen stellst du oben rechts ein, solange die Trainings zu sehen sind.
 
 | Textoption | Wirkung |
 | --- | --- |
@@ -49,8 +43,8 @@ Jede Kombination aus Training, Dauer und Optionen hat ihre eigene Statistik. Ein
 3. Gib Name, Beschreibung und Wörter ein. Trenne die Wörter mit Leerzeichen oder Zeilenumbrüchen.
 
 ^^^
-![Dialog Neues Training mit Name, Beschreibung und einer Liste von Wörtern zum Weltraum](../../assets/own-training-light.png#only-light){.image-frame .image-zoom-on width="950"}
-![Dialog Neues Training mit Name, Beschreibung und einer Liste von Wörtern zum Weltraum](../../assets/own-training-dark.png#only-dark){.image-frame .image-zoom-on width="950"}
+![Dialog Neues Training mit Name, Beschreibung und einer Liste von Wörtern zum Weltraum](../../assets/own-training-light.png#only-light){.image-frame .image-zoom-on width="720"}
+![Dialog Neues Training mit Name, Beschreibung und einer Liste von Wörtern zum Weltraum](../../assets/own-training-dark.png#only-dark){.image-frame .image-zoom-on width="720"}
 ^^^ Eine eigene Wortliste, hier mit Begriffen rund um den Weltraum.
 
 Zwei verschiedene Wörter reichen schon, höchstens sind es 5.000. Wörter mit Zeichen, die deine Tastatur nicht tippen kann, lässt Ten Fingers beim Training einfach weg.

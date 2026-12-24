@@ -1,7 +1,6 @@
 ---
 title: Error modes in Ten Typing Fingers
 description: The six error modes of Ten Typing Fingers compared, from Free Choice to Flawless, and when to use which.
-icon: material-shield-check-outline
 navigation:
   title: Error modes
   order: 50
@@ -12,8 +11,8 @@ navigation:
 An error mode decides what happens after a typo. The wrong character always turns red right away. The rest is up to you. Choose a mode in the On Error menu at the top right of a lesson, or in the menu bar under Lesson.
 
 ^^^
-![Open On Error menu with six entries, including Free Choice and Flawless](../../assets/error-menu-light.png#only-light){.image-frame .image-zoom-on width="485"}
-![Open On Error menu with six entries, including Free Choice and Flawless](../../assets/error-menu-dark.png#only-dark){.image-frame .image-zoom-on width="485"}
+![Open On Error menu with six entries, including Free Choice and Flawless](../../assets/error-menu-light.png#only-light){.image-frame .image-zoom-on width="199"}
+![Open On Error menu with six entries, including Free Choice and Flawless](../../assets/error-menu-dark.png#only-dark){.image-frame .image-zoom-on width="199"}
 ^^^ The On Error menu in a lesson.
 
 | Mode | What happens | Good if you |
@@ -32,8 +31,8 @@ Free Choice is the default.
 In these two modes, a session can fail. The text then fades except for the word that caused it. In Flawless, you also see which character was expected and which one you typed. In Exact Words, you see the wrong word. Stop typing for a moment, then press ++"Space"++ to try again.
 
 ^^^
-![Failed session in Flawless mode with the expected and the typed character](../../assets/flawless-failed-light.png#only-light){.image-frame .image-zoom-on width="838"}
-![Failed session in Flawless mode with the expected and the typed character](../../assets/flawless-failed-dark.png#only-dark){.image-frame .image-zoom-on width="838"}
+![Failed session in Flawless mode with the expected and the typed character](../../assets/flawless-failed-light.png#only-light){.image-zoom-on width="838"}
+![Failed session in Flawless mode with the expected and the typed character](../../assets/flawless-failed-dark.png#only-dark){.image-zoom-on width="838"}
 ^^^ A failed attempt in Flawless mode. It doesn’t go into your statistics.
 
 You can only choose Flawless while the current session has no errors, and Exact Words while no wrong word is left behind. Otherwise, start over with ++cmd+enter++ first.

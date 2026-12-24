@@ -1,7 +1,6 @@
 ---
 title: Grundlagen des 10-Finger-Schreibens
 description: Wie das 10-Finger-Schreiben funktioniert. Grundstellung, Fingerzonen, Umschalttaste, Haltung und ein einfacher Übungsplan.
-icon: material-school-outline
 navigation:
   title: Grundlagen
   order: 6
@@ -15,8 +14,8 @@ Beim 10-Finger-Schreiben hat jeder Finger seine festen Tasten. Du musst nicht me
 Lernen kann das jeder. Es braucht kein Talent, nur etwas Geduld und regelmäßiges Üben. Die ersten Tage fühlen sich langsam an, auch wenn du mit zwei oder vier Fingern schon flott unterwegs bist. Das ist normal und geht vorbei.
 
 ^^^
-![Bildschirmtastatur mit farbig markierter Grundstellung A S D F und J K L Ö](../assets/home-row-light.png#only-light){.image-frame .image-zoom-on width="838"}
-![Bildschirmtastatur mit farbig markierter Grundstellung A S D F und J K L Ö](../assets/home-row-dark.png#only-dark){.image-frame .image-zoom-on width="838"}
+![Bildschirmtastatur mit farbig markierter Grundstellung A S D F und J K L Ö](../assets/home-row-light.png#only-light){.image-zoom-on width="838"}
+![Bildschirmtastatur mit farbig markierter Grundstellung A S D F und J K L Ö](../assets/home-row-dark.png#only-dark){.image-zoom-on width="838"}
 ^^^ Hier ruhen die Finger. Von diesen acht Tasten aus erreichst du alle anderen.
 
 ## In dieser Reihenfolge

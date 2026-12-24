@@ -1,7 +1,6 @@
 ---
 title: Hilfen beim Tippen in Ten Fingers
 description: Bildschirmtastatur, Fingerzonen, Hände, Grundstellung, Blickführung und automatische Pause einstellen und nach und nach ausblenden.
-icon: material-eye-outline
 navigation:
   title: Hilfen beim Tippen
   order: 40
@@ -14,15 +13,15 @@ Am Anfang helfen dir Tastatur, Farben und Hände auf dem Bildschirm. Später wil
 Du findest sie im Menü „Ansicht“ des Trainings (das Auge oben rechts) und in der Menüleiste unter „Darstellung“. Schneller geht es mit ++cmd+1++ bis ++cmd+9++.
 
 ^^^
-![Geöffnetes Menü Ansicht mit Einträgen für Metriken, Hände, Blickführung und Tastatur](../../assets/view-menu-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Geöffnetes Menü Ansicht mit Einträgen für Metriken, Hände, Blickführung und Tastatur](../../assets/view-menu-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Geöffnetes Menü Ansicht mit Einträgen für Metriken, Hände, Blickführung und Tastatur](../../assets/view-menu-light.png#only-light){.image-frame .image-zoom-on width="336"}
+![Geöffnetes Menü Ansicht mit Einträgen für Metriken, Hände, Blickführung und Tastatur](../../assets/view-menu-dark.png#only-dark){.image-frame .image-zoom-on width="336"}
 ^^^ Das Menü „Ansicht“. Öffnest du es während des Tippens, macht die Lektion eine Pause.
 
 ## Tastatur
 
 ^^^
-![Ausschnitt mit Händen, Tippzeile und Bildschirmtastatur, die nächste Taste ist hervorgehoben](../../assets/next-finger-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Ausschnitt mit Händen, Tippzeile und Bildschirmtastatur, die nächste Taste ist hervorgehoben](../../assets/next-finger-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Ausschnitt mit Händen, Tippzeile und Bildschirmtastatur, die nächste Taste ist hervorgehoben](../../assets/next-finger-light.png#only-light){.image-zoom-on width="960"}
+![Ausschnitt mit Händen, Tippzeile und Bildschirmtastatur, die nächste Taste ist hervorgehoben](../../assets/next-finger-dark.png#only-dark){.image-zoom-on width="960"}
 ^^^ Die nächste Taste ist hervorgehoben, der passende Finger farbig.
 
 | Hilfe | Kürzel | Wirkung |
@@ -37,8 +36,8 @@ Du findest sie im Menü „Ansicht“ des Trainings (das Auge oben rechts) und i
 Die Fingerzonen sind anfangs aus. „Alle“ zeigt jede Zone, „Dynamisch“ nur die des Fingers, der gerade dran ist. Was dahintersteckt, erklären die [Grundlagen](../../grundlagen/fingerzonen/README.md).
 
 ^^^
-![Geneigte Bildschirmtastatur mit farbigem Rand um jede Fingerzone](../../assets/tilted-keyboard-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Geneigte Bildschirmtastatur mit farbigem Rand um jede Fingerzone](../../assets/tilted-keyboard-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Geneigte Bildschirmtastatur mit farbigem Rand um jede Fingerzone](../../assets/tilted-keyboard-light.png#only-light){.image-zoom-on width="960"}
+![Geneigte Bildschirmtastatur mit farbigem Rand um jede Fingerzone](../../assets/tilted-keyboard-dark.png#only-dark){.image-zoom-on width="960"}
 ^^^ Alle Fingerzonen und starke Neigung.
 
 Bei Zeichen wie é, ñ oder â braucht es zwei Anschläge. Die Tastatur zeigt sie dir nacheinander.
@@ -55,8 +54,8 @@ Es gibt zwei Arten, den Text zu lesen. Probiere beide aus.
 - **Lesezeile:** Der Text steht still und du liest ihn Zeile für Zeile. Du kannst eine, zwei oder drei Zeilen anzeigen lassen.
 
 ^^^
-![Lesezeile mit drei Textzeilen in großer Schrift](../../assets/reading-line-light.png#only-light){.image-frame .image-zoom-on width="838"}
-![Lesezeile mit drei Textzeilen in großer Schrift](../../assets/reading-line-dark.png#only-dark){.image-frame .image-zoom-on width="838"}
+![Lesezeile mit drei Textzeilen in großer Schrift](../../assets/reading-line-light.png#only-light){.image-zoom-on width="838"}
+![Lesezeile mit drei Textzeilen in großer Schrift](../../assets/reading-line-dark.png#only-dark){.image-zoom-on width="838"}
 ^^^ Lesezeile mit drei Zeilen und großer Schrift. So liest du auch im Alltag.
 
 Zwischen Text und Tastatur zeigt eine dünne Linie, wie weit du bist, im Training auf Zeit die abgelaufene Zeit. Rote Striche markieren deine Tippfehler. Unter „Fortschritt“ kannst du die Fehler weglassen oder die Linie ausschalten.
@@ -75,8 +74,8 @@ Sobald du die Tasten kennst, nimm die Hilfen Stück für Stück weg. Diese Reihe
 4. Tastatur ausschalten: ++cmd+3++
 
 ^^^
-![Lektion mit Bildschirmtastatur ohne Beschriftung](../../assets/blank-keys-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Lektion mit Bildschirmtastatur ohne Beschriftung](../../assets/blank-keys-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Lektion mit Bildschirmtastatur ohne Beschriftung](../../assets/blank-keys-light.png#only-light){.image-zoom-on width="960"}
+![Lektion mit Bildschirmtastatur ohne Beschriftung](../../assets/blank-keys-dark.png#only-dark){.image-zoom-on width="960"}
 ^^^ Ohne Beschriftung musst du dich an die Lage der Tasten erinnern.
 
 Wenn die Genauigkeit einbricht, schalte die letzte Hilfe wieder ein und übe ein paar Tage damit weiter.
@@ -85,11 +84,6 @@ Wenn die Genauigkeit einbricht, schalte die letzte Hilfe wieder ein und übe ein
 
 - **Fehlerton:** Du hörst sofort, wenn du dich vertippst. Zum Ausschalten nimmst du in der Menüleiste „Training“ und dann „Fehlerton“.
 - **Timeout:** Tippst du 2, 5 oder 8 Sekunden lang nichts, macht die Lektion eine Pause und die Uhr hält an. Praktisch, wenn oft das Telefon klingelt. Einstellen oder ausschalten kannst du das in der Menüleiste unter „Training“ und „Timeout“.
-
-^^^
-![Pausierte Lektion mit verdecktem Text und dem Hinweis Drücke Leertaste zum Fortfahren](../../assets/paused-light.png#only-light){.image-frame .image-zoom-on width="838"}
-![Pausierte Lektion mit verdecktem Text und dem Hinweis Drücke Leertaste zum Fortfahren](../../assets/paused-dark.png#only-dark){.image-frame .image-zoom-on width="838"}
-^^^ In der Pause ist der Text verdeckt. Die Leertaste setzt den Durchgang fort.
 
 ---
 

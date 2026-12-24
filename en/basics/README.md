@@ -1,7 +1,6 @@
 ---
 title: Touch typing basics
 description: How touch typing works. Home row, finger zones, the Shift key, posture, and a simple practice plan.
-icon: material-school-outline
 navigation:
   title: Basics
   order: 6
@@ -15,8 +14,8 @@ In touch typing, every finger has its own keys. You don’t need to look at the 
 Anyone can learn it. It takes no talent, just some patience and regular practice. The first few days feel slow, even if you are already quick with two or four fingers. That’s normal, and it passes.
 
 ^^^
-![On-screen keyboard with the home row A S D F and J K L semicolon highlighted in color](../assets/home-row-light.png#only-light){.image-frame .image-zoom-on width="838"}
-![On-screen keyboard with the home row A S D F and J K L semicolon highlighted in color](../assets/home-row-dark.png#only-dark){.image-frame .image-zoom-on width="838"}
+![On-screen keyboard with the home row A S D F and J K L semicolon highlighted in color](../assets/home-row-light.png#only-light){.image-zoom-on width="838"}
+![On-screen keyboard with the home row A S D F and J K L semicolon highlighted in color](../assets/home-row-dark.png#only-dark){.image-zoom-on width="838"}
 ^^^ Your fingers rest here. From these eight keys you can reach all the others.
 
 ## In this order

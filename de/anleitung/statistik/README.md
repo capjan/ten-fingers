@@ -1,7 +1,6 @@
 ---
 title: Statistik und Punkte in Ten Fingers
 description: Tempo, Genauigkeit, Fehler, Punkte und Ränge verstehen, Tippfehler auf der Tastatur finden und einzelne Tasten gezielt üben.
-icon: material-chart-line
 navigation:
   title: Statistik
   order: 60
@@ -32,8 +31,8 @@ Ab drei Durchgängen kommt eine Kurve dazu. Der Ring markiert deinen Bestwert, d
 Klicke auf die Punkte oder drücke ++cmd+i++, dann rechnet dir Ten Fingers vor, wie sie entstanden sind.
 
 ^^^
-![Aufgeklapptes Feld mit der Rechnung für die Punkte und den Grenzen der Ränge](../../assets/points-light.png#only-light){.image-frame .image-zoom-on width="605"}
-![Aufgeklapptes Feld mit der Rechnung für die Punkte und den Grenzen der Ränge](../../assets/points-dark.png#only-dark){.image-frame .image-zoom-on width="605"}
+![Aufgeklapptes Feld mit der Rechnung für die Punkte und den Grenzen der Ränge](../../assets/points-light.png#only-light){.image-frame .image-zoom-on width="309"}
+![Aufgeklapptes Feld mit der Rechnung für die Punkte und den Grenzen der Ränge](../../assets/points-dark.png#only-dark){.image-frame .image-zoom-on width="309"}
 ^^^ Die Rechnung hinter den Punkten und die Grenzen der Ränge.
 
 Von den getippten Zeichen werden für jeden Fehler, den du stehen lässt, fünf abgezogen. Schaffst du dann noch 300 Zeichen pro Minute, das sind 60 WPM, bekommst du 1.000 Punkte. Mehr gibt es nicht. Korrigierte Fehler kosten keine Punkte, nur die Zeit fürs Korrigieren.
@@ -54,8 +53,8 @@ Oben unter „Statistik“ steht, wie viel Tempo dir bis zum nächsten Rang fehl
 Die Tastatur links zeigt, wo du dich vertippt hast. Je kräftiger das Rot, desto höher die Fehlerquote. Die genauen Werte stehen in der Liste darunter. Tasten, die im Text nicht vorkamen, sind blass.
 
 ^^^
-![Ausschnitt der Tippfehlerverteilung mit rot gefärbten Tasten und einer Liste](../../assets/typo-distribution-light.png#only-light){.image-frame .image-zoom-on width="585"}
-![Ausschnitt der Tippfehlerverteilung mit rot gefärbten Tasten und einer Liste](../../assets/typo-distribution-dark.png#only-dark){.image-frame .image-zoom-on width="585"}
+![Ausschnitt der Tippfehlerverteilung mit rot gefärbten Tasten und einer Liste](../../assets/typo-distribution-light.png#only-light){.image-zoom-on width="571"}
+![Ausschnitt der Tippfehlerverteilung mit rot gefärbten Tasten und einer Liste](../../assets/typo-distribution-dark.png#only-dark){.image-zoom-on width="571"}
 ^^^ Rot gefärbte Tasten und die Liste der häufigsten Fehler.
 
 Wenn du mit der Maus über die Karte fährst, erscheinen zwei Knöpfe. „#“ sortiert die Liste nach der Anzahl der Fehler, „%“ nach der Fehlerquote. Klickst du eine Taste an, siehst du auch, was du stattdessen getippt hast. Verwechselst du zwei Tasten öfter, steht das unter „Häufig verwechselt“.
@@ -67,8 +66,8 @@ Wenn du mit der Maus über die Karte fährst, erscheinen zwei Knöpfe. „#“ s
 3. Tippe die Wörter, bis das Rot verschwunden ist.
 
 ^^^
-![Kleine Übung über der Statistik mit einer roten Taste und einer Tippzeile](../../assets/practice-key-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Kleine Übung über der Statistik mit einer roten Taste und einer Tippzeile](../../assets/practice-key-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Kleine Übung über der Statistik mit einer roten Taste und einer Tippzeile](../../assets/practice-key-light.png#only-light){.image-frame .image-zoom-on width="667"}
+![Kleine Übung über der Statistik mit einer roten Taste und einer Tippzeile](../../assets/practice-key-dark.png#only-dark){.image-frame .image-zoom-on width="667"}
 ^^^ Mit jedem richtigen Anschlag wird die Taste blasser.
 
 Hier läuft keine Uhr, und das Ergebnis wird nicht gespeichert. ++"esc"++ schließt die Übung.
@@ -82,8 +81,8 @@ Ziffern, Satzzeichen und die Leertaste lassen sich hier nicht üben. Lege dafür
 Rechts siehst du dein Tempo über den ganzen Durchgang und darunter in Rot, wo Fehler passiert sind. Oft erkennt man hier ein Muster: Vielleicht wirst du gegen Ende langsamer, oder ein Fehler zieht gleich den nächsten nach sich.
 
 ^^^
-![Vergrößerter Ausschnitt des Verlaufs mit markierter Stelle und den Zeichen dazu](../../assets/chart-detail-light.png#only-light){.image-frame .image-zoom-on width="580"}
-![Vergrößerter Ausschnitt des Verlaufs mit markierter Stelle und den Zeichen dazu](../../assets/chart-detail-dark.png#only-dark){.image-frame .image-zoom-on width="580"}
+![Vergrößerter Ausschnitt des Verlaufs mit markierter Stelle und den Zeichen dazu](../../assets/chart-detail-light.png#only-light){.image-zoom-on width="572"}
+![Vergrößerter Ausschnitt des Verlaufs mit markierter Stelle und den Zeichen dazu](../../assets/chart-detail-dark.png#only-dark){.image-zoom-on width="572"}
 ^^^ Hineingezoomt: Tempo, Fehler und der Text an dieser Stelle.
 
 Klicke auf eine Stelle, um den Text dazu zu sehen. Mit dem Mausrad oder ++plus++ und ++minus++ zoomst du, ++0++ zeigt wieder alles. Pausen sind aus dem Verlauf herausgeschnitten.

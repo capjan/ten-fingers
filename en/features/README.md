@@ -1,6 +1,5 @@
 ---
 title: Mac typing tutor features | Ten Typing Fingers
-icon: material-star-outline
 description: What the typing tutor Ten Typing Fingers can do. Lessons, timed practice, finger zones, weak key practice, and statistics.
 navigation:
   title: Features
@@ -10,79 +9,65 @@ navigation:
 
 # What Ten Typing Fingers can do
 
-Ten Typing Fingers is a typing tutor for the Mac that you buy once. You can get it in the [Mac App Store](https://apps.apple.com/us/app/ten-typing-fingers/id6483865396). This page is the short version. The [guide](../guide/README.md) explains how to use everything.
+The short version. The [guide](../guide/README.md) explains how to use everything.
+
+## Hints while you type
+
+^^^
+![Hands, typing line, and on-screen keyboard, the next key and the matching finger are colored](../assets/next-finger-light.png#only-light){.image-zoom-on width="960"}
+![Hands, typing line, and on-screen keyboard, the next key and the matching finger are colored](../assets/next-finger-dark.png#only-dark){.image-zoom-on width="960"}
+^^^ You see the next key, the finger for it, and the way there.
+
+The hands show the right finger, including the one for Shift. The text moves past a fixed focus point, or you read it line by line on the reading line. Every hint can be hidden, until you type without looking.
+
+[More about the hints](../guide/typing-hints/README.md)
 
 ## Lessons
 
 ^^^
-![Lesson overview with keyboard previews and earlier results](../assets/lesson-selection-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Lesson overview with keyboard previews and earlier results](../assets/lesson-selection-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ All lessons are open from the start.
+![Card of the first lesson with a small keyboard, speed, accuracy, and rank](../assets/lesson-card-light.png#only-light){.image-zoom-on width="374"}
+![Card of the first lesson with a small keyboard, speed, accuracy, and rank](../assets/lesson-card-dark.png#only-dark){.image-zoom-on width="374"}
+^^^ Each card shows the keys, your speed, your accuracy, and your rank.
 
-- A course from the home row to punctuation, numbers, and programming keywords
-- Your own lessons with your own texts, including tabs and line breaks
-- Lessons in 19 languages
+The course goes from the home row to punctuation, numbers, and programming keywords, in 19 languages. All lessons are open from the start. You can practice your own texts the same way, including tabs and line breaks.
 
 [More about lessons](../guide/lessons/README.md)
 
 ## Timed practice
 
 ^^^
-![Overview of timed practice with topics, speed, and history](../assets/timed-training-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Overview of timed practice with topics, speed, and history](../assets/timed-training-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Card of the Top 200 practice with speed, history, accuracy, and rank](../assets/practice-card-light.png#only-light){.image-zoom-on width="374"}
+![Card of the Top 200 practice with speed, history, accuracy, and rank](../assets/practice-card-dark.png#only-dark){.image-zoom-on width="374"}
 ^^^ Every session draws new words.
 
-- 30 seconds, 1, 2, or 5 minutes
-- The most common words in your language, or one of six topics
-- Your own practice with up to 5,000 words
-- With punctuation, with numbers, or all in lowercase if you like
+For 30 seconds, 1, 2, or 5 minutes, you type the most common words in your language, one of six topics, or your own list of up to 5,000 words. Punctuation, numbers, and capital letters can be turned on or off.
 
 [More about timed practice](../guide/timed-practice/README.md)
-
-## Hints while you type
-
-^^^
-![Hands, typing line, and on-screen keyboard, the next key and the matching finger are colored](../assets/next-finger-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Hands, typing line, and on-screen keyboard, the next key and the matching finger are colored](../assets/next-finger-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ You see the next key, the finger for it, and the way there.
-
-- On-screen keyboard with home row and finger zones
-- Hands that show the right finger, including the one for Shift
-- Text at a fixed focus point, or line by line on the reading line
-- Every hint can be hidden, until you type without looking
-- Pause by hand, or automatically when you stop typing
-
-[More about the hints](../guide/typing-hints/README.md)
-
-## Six error modes
-
-They range from Free Choice, where you decide whether to fix a typo, to Flawless, where the first error ends the session. [Compare all six](../guide/error-modes/README.md)
 
 ## Statistics
 
 ^^^
-![Statistics with key figures, distribution of typing errors, and a chart](../assets/training-results-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Statistics with key figures, distribution of typing errors, and a chart](../assets/training-results-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Four cards with typing speed, accuracy, errors, and points, each with a small chart](../assets/key-figures-light.png#only-light){.image-zoom-on width="1161"}
+![Four cards with typing speed, accuracy, errors, and points, each with a small chart](../assets/key-figures-dark.png#only-dark){.image-zoom-on width="1161"}
 ^^^ Speed, accuracy, errors, and points, each with its history and your best result.
 
-- Typing errors for each key, and the keys you often mix up
-- Practice weak keys: pick one yourself, or let Practice Weak Spots find your weakest letters
-- Ranks from Beginner to Master, and how much speed you need for the next one
-- A chart of speed and errors that you can zoom into
-- Overall statistics for all your sessions
+You see the typing errors for each key, the keys you often mix up, and a chart of your speed. Practice Weak Spots finds your weakest letters for you. The ranks go from Beginner to Master.
 
 [More about statistics](../guide/statistics/README.md)
+
+## Six error modes
+
+With Free Choice, you decide whether to fix a typo. With Flawless, the first error ends the session. [Compare all six](../guide/error-modes/README.md)
 
 ## Keyboard and appearance
 
 - 35 input sources, including Dvorak and Colemak, detected automatically
 - MacBook or Magic Keyboard, ANSI or ISO
 - Interface in English, German, Danish, French, Spanish, Italian, Dutch, and Portuguese
-- Light, dark, and in your accent color
-- App size from 80 to 200 percent, and your choice of font and cursor
-- Works entirely without a mouse, see [keyboard shortcuts](../guide/shortcuts/README.md)
+- Light, dark, and in your accent color, at any size from 80 to 200 percent
+- Works entirely without a mouse
 
-[All languages and keyboards](../guide/keyboard/README.md) · [Settings](../guide/settings/README.md)
+[Languages and keyboards](../guide/keyboard/README.md) · [Settings](../guide/settings/README.md) · [Keyboard shortcuts](../guide/shortcuts/README.md)
 
 ## Price and privacy
 

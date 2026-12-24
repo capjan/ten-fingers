@@ -1,7 +1,6 @@
 ---
 title: Sprachen und Tastaturen in Ten Fingers
 description: 35 Eingabequellen, 19 Sprachen für Lektionen, ISO und ANSI. So stellst du in Ten Fingers die richtige Tastatur ein.
-icon: material-translate
 navigation:
   title: Sprachen und Tastaturen
   order: 70
@@ -16,8 +15,8 @@ Damit die Hinweise stimmen, muss Ten Fingers wissen, was auf deinen Tasten steht
 Anfangs steht die Auswahl auf „Automatisch“. Ten Fingers benutzt dann das Layout, das in macOS eingestellt ist, und wechselt mit, wenn du es dort umschaltest. Du kannst auch eine Eingabequelle fest auswählen.
 
 ^^^
-![Geöffnetes Menü der Eingabequellen, nach Sprachen gruppiert](../../assets/input-sources-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Geöffnetes Menü der Eingabequellen, nach Sprachen gruppiert](../../assets/input-sources-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Geöffnetes Menü der Eingabequellen, nach Sprachen gruppiert](../../assets/input-sources-light.png#only-light){.image-frame .image-zoom-on width="282"}
+![Geöffnetes Menü der Eingabequellen, nach Sprachen gruppiert](../../assets/input-sources-dark.png#only-dark){.image-frame .image-zoom-on width="282"}
 ^^^ Die Layouts sind nach Sprachen sortiert.
 
 Mit der Eingabequelle wechselt auch der Kurs. Bei einem spanischen Layout bekommst du spanische Lektionen und Wörter, mit eigenen Ergebnissen. Britische, irische und australische Layouts haben Lektionen in britischer Schreibweise, US-Layouts in amerikanischer.

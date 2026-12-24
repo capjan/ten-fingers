@@ -1,7 +1,6 @@
 ---
 title: Getting started with Ten Typing Fingers
 description: Install Ten Typing Fingers, check your keyboard, type your first lesson, and read the result.
-icon: material-rocket-launch-outline
 navigation:
   title: Getting started
   order: 10
@@ -22,11 +21,16 @@ Outside the US, the app is called Ten Fingers. Look for that name in your Mac Ap
 The input source and your keyboard are at the top right of the lesson overview. The app takes the input source from macOS. Still, take a quick look: does the on-screen keyboard look like the one in front of you? If not, see [Languages and keyboards](../keyboard/README.md).
 
 ^^^
-![Lesson overview with cards that show the practiced keys on small keyboards](../../assets/lesson-selection-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Lesson overview with cards that show the practiced keys on small keyboards](../../assets/lesson-selection-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ The lesson overview. Input source, keyboard, and theme are at the top right.
+![Two menus with the input source US and the Magic Keyboard](../../assets/keyboard-choice-light.png#only-light){.image-zoom-on width="347"}
+![Two menus with the input source US and the Magic Keyboard](../../assets/keyboard-choice-dark.png#only-dark){.image-zoom-on width="347"}
+^^^ The input source on the left, your keyboard on the right.
 
 ## 3. Place your fingers
+
+^^^
+![On-screen keyboard with the home row A S D F and J K L semicolon highlighted in color](../../assets/home-row-light.png#only-light){.image-zoom-on width="838"}
+![On-screen keyboard with the home row A S D F and J K L semicolon highlighted in color](../../assets/home-row-dark.png#only-dark){.image-zoom-on width="838"}
+^^^ The colored keys are where your fingers rest.
 
 Put your index fingers on ++f++ and ++j++. On most keyboards you can feel a small ridge there. The other fingers go next to them on ++a++ ++s++ ++d++ and ++k++ ++l++ ++semicolon++. There’s more about this under [Home row](../../basics/home-row/README.md).
 
@@ -35,8 +39,8 @@ Put your index fingers on ++f++ and ++j++. On most keyboards you can feel a smal
 Click the first card. The text is still hidden, so you can’t read ahead and every session starts the same way. Press ++"Space"++ to begin.
 
 ^^^
-![A lesson in progress with text, hands, and a color-coded on-screen keyboard](../../assets/typing-training-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![A lesson in progress with text, hands, and a color-coded on-screen keyboard](../../assets/typing-training-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Hands, typing line, and on-screen keyboard, the next key and the matching finger are colored](../../assets/next-finger-light.png#only-light){.image-zoom-on width="960"}
+![Hands, typing line, and on-screen keyboard, the next key and the matching finger are colored](../../assets/next-finger-dark.png#only-dark){.image-zoom-on width="960"}
 ^^^ Type the character under the cursor. The keyboard and hands show you which finger to use.
 
 Need a break? Press ++"esc"++. ++"Space"++ continues, and ++cmd+enter++ starts over.
@@ -46,9 +50,9 @@ Need a break? Press ++"esc"++. ++"Space"++ continues, and ++cmd+enter++ starts o
 After the last character, the statistics open. In the beginning, only pay attention to accuracy. Speed comes later on its own.
 
 ^^^
-![Statistics with speed, accuracy, errors, and points above a keyboard and a chart](../../assets/training-results-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Statistics with speed, accuracy, errors, and points above a keyboard and a chart](../../assets/training-results-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ The four key figures at the top, typing errors per key at the bottom left, and the chart on the right.
+![Four cards with typing speed, accuracy, errors, and points](../../assets/key-figures-light.png#only-light){.image-zoom-on width="1161"}
+![Four cards with typing speed, accuracy, errors, and points](../../assets/key-figures-dark.png#only-dark){.image-zoom-on width="1161"}
+^^^ The four key figures. Below them you see the typing errors per key and the chart.
 
 Continue at the bottom: Repeat starts the same lesson again, Next Lesson opens the one after it.
 

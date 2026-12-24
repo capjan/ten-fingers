@@ -1,7 +1,6 @@
 ---
 title: Settings of Ten Typing Fingers
 description: Light or dark mode, font and size of the typing text, cursor shape, dimming, and zoom in Ten Typing Fingers.
-icon: material-tune
 navigation:
   title: Settings
   order: 80

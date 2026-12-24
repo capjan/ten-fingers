@@ -1,7 +1,6 @@
 ---
 title: Umschalttaste, Sonderzeichen und Akzente tippen
 description: Großbuchstaben mit der richtigen Hand tippen, Sonderzeichen auf der deutschen Mac-Tastatur finden und Akzente setzen.
-icon: material-apple-keyboard-shift
 navigation:
   title: Umschalttaste
   order: 30
@@ -14,8 +13,8 @@ navigation:
 Die eine Hand hält die Umschalttaste, die andere tippt den Buchstaben. Für ein großes I drückt also der linke kleine Finger die Umschalttaste und der rechte Mittelfinger das I. Für ein großes A ist es umgekehrt.
 
 ^^^
-![Tastatur beim Buchstaben I, markiert sind die linke Umschalttaste und die Taste I](../../assets/shift-key-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Tastatur beim Buchstaben I, markiert sind die linke Umschalttaste und die Taste I](../../assets/shift-key-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Tastatur beim Buchstaben I, markiert sind die linke Umschalttaste und die Taste I](../../assets/shift-key-light.png#only-light){.image-zoom-on width="960"}
+![Tastatur beim Buchstaben I, markiert sind die linke Umschalttaste und die Taste I](../../assets/shift-key-dark.png#only-dark){.image-zoom-on width="960"}
 ^^^ Großes I: links halten, rechts tippen.
 
 So geht es Schritt für Schritt:
@@ -60,11 +59,9 @@ Für é drückst du zuerst die Akzenttaste ++"´"++ und dann ++e++. Nach dem ers
 
 ## Mit Ten Fingers üben
 
-Groß- und Kleinschreibung kommt im deutschen Kurs ab „Basis 9“ vor. Ten Fingers zeigt dir beide Finger an, den für die Umschalttaste und den für den Buchstaben. Bei Akzenten siehst du die Tasten nacheinander.
+Groß- und Kleinschreibung kommt im deutschen Kurs ab „Basis 9“ vor. [Ten Fingers](../../features/README.md) zeigt dir beide Finger an, den für die Umschalttaste und den für den Buchstaben. Bei Akzenten siehst du die Tasten nacheinander.
 
 Für Sonderzeichen lohnt sich eine [eigene Lektion](../../anleitung/lektionen/README.md#eigene-lektionen), zum Beispiel mit E-Mail-Adressen oder etwas Quellcode.
-
-Ten Fingers ist ein Tipptrainer für den Mac, den du einmal kaufst: [Funktionen ansehen](../../features/README.md) oder [zum Mac App Store](https://apps.apple.com/de/app/ten-fingers/id6476569115?mt=12).
 
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Erste Schritte mit Ten Fingers
 description: Ten Fingers installieren, die Tastatur prüfen, die erste Lektion tippen und das Ergebnis lesen.
-icon: material-rocket-launch-outline
 navigation:
   title: Erste Schritte
   order: 10
@@ -20,11 +19,16 @@ Lade Ten Fingers aus dem [Mac App Store](https://apps.apple.com/de/app/ten-finge
 Oben rechts in der Lektionsübersicht stehen die Eingabequelle und deine Tastatur. Die Eingabequelle übernimmt Ten Fingers von macOS. Schau trotzdem kurz hin, ob die Bildschirmtastatur so aussieht wie die Tastatur vor dir. Wenn nicht, hilft [Sprachen und Tastaturen](../tastatur/README.md).
 
 ^^^
-![Lektionsübersicht mit Kacheln, auf denen kleine Tastaturen die geübten Tasten zeigen](../../assets/lesson-selection-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Lektionsübersicht mit Kacheln, auf denen kleine Tastaturen die geübten Tasten zeigen](../../assets/lesson-selection-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ Die Lektionsübersicht. Oben rechts stellst du Eingabequelle, Tastatur und Farbschema ein.
+![Zwei Menüs mit der Eingabequelle Deutsch und dem Magic Keyboard](../../assets/keyboard-choice-light.png#only-light){.image-zoom-on width="384"}
+![Zwei Menüs mit der Eingabequelle Deutsch und dem Magic Keyboard](../../assets/keyboard-choice-dark.png#only-dark){.image-zoom-on width="384"}
+^^^ Links die Eingabequelle, rechts deine Tastatur.
 
 ## 3. Finger auflegen
+
+^^^
+![Bildschirmtastatur mit farbig markierter Grundstellung A S D F und J K L Ö](../../assets/home-row-light.png#only-light){.image-zoom-on width="838"}
+![Bildschirmtastatur mit farbig markierter Grundstellung A S D F und J K L Ö](../../assets/home-row-dark.png#only-dark){.image-zoom-on width="838"}
+^^^ Die farbigen Tasten sind der Platz deiner Finger.
 
 Lege die Zeigefinger auf ++f++ und ++j++. Auf den meisten Tastaturen spürst du dort einen kleinen Steg. Die übrigen Finger liegen daneben auf ++a++ ++s++ ++d++ und ++k++ ++l++ ++"Ö"++. Mehr dazu steht unter [Grundstellung](../../grundlagen/grundstellung/README.md).
 
@@ -33,8 +37,8 @@ Lege die Zeigefinger auf ++f++ und ++j++. Auf den meisten Tastaturen spürst du 
 Klicke auf die erste Kachel. Der Text ist noch verdeckt, damit du ihn nicht vorher liest und jeder Durchgang gleich beginnt. Mit ++"Leertaste"++ geht es los.
 
 ^^^
-![Lektion während des Tippens mit Text, Händen und farbiger Bildschirmtastatur](../../assets/typing-training-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Lektion während des Tippens mit Text, Händen und farbiger Bildschirmtastatur](../../assets/typing-training-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Hände, Tippzeile und Bildschirmtastatur, die nächste Taste und der passende Finger sind farbig](../../assets/next-finger-light.png#only-light){.image-zoom-on width="960"}
+![Hände, Tippzeile und Bildschirmtastatur, die nächste Taste und der passende Finger sind farbig](../../assets/next-finger-dark.png#only-dark){.image-zoom-on width="960"}
 ^^^ Tippe das Zeichen unter dem Cursor. Tastatur und Hände zeigen dir, welcher Finger dran ist.
 
 Brauchst du eine Pause, drücke ++"esc"++. Mit ++"Leertaste"++ machst du weiter, mit ++cmd+enter++ fängst du von vorn an.
@@ -44,9 +48,9 @@ Brauchst du eine Pause, drücke ++"esc"++. Mit ++"Leertaste"++ machst du weiter,
 Nach dem letzten Zeichen öffnet sich die Statistik. Achte am Anfang nur auf die Genauigkeit. Das Tempo kommt später von allein.
 
 ^^^
-![Statistik mit Tempo, Genauigkeit, Fehlern und Punkten, darunter Tastatur und Verlauf](../../assets/training-results-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Statistik mit Tempo, Genauigkeit, Fehlern und Punkten, darunter Tastatur und Verlauf](../../assets/training-results-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ Oben die vier Kennzahlen, unten links die Tippfehler je Taste, rechts der Verlauf.
+![Vier Karten mit Geschwindigkeit, Genauigkeit, Fehlern und Punkten](../../assets/key-figures-light.png#only-light){.image-zoom-on width="1161"}
+![Vier Karten mit Geschwindigkeit, Genauigkeit, Fehlern und Punkten](../../assets/key-figures-dark.png#only-dark){.image-zoom-on width="1161"}
+^^^ Die vier Kennzahlen. Darunter siehst du die Tippfehler je Taste und den Verlauf.
 
 Unten geht es weiter: „Wiederholen“ startet dieselbe Lektion noch einmal, „Nächste Lektion“ die folgende.
 

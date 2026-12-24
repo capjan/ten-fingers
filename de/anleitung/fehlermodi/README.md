@@ -1,7 +1,6 @@
 ---
 title: Fehlermodi in Ten Fingers
 description: Die sechs Fehlermodi von Ten Fingers im Vergleich, von Freie Wahl bis Makellos, und wann welcher passt.
-icon: material-shield-check-outline
 navigation:
   title: Fehlermodi
   order: 50
@@ -12,8 +11,8 @@ navigation:
 Ein Fehlermodus legt fest, was nach einem Tippfehler passiert. Das falsche Zeichen wird immer sofort rot. Den Rest entscheidest du beim Tippen oben rechts im Menü „Bei Fehler“ oder in der Menüleiste unter „Training“.
 
 ^^^
-![Geöffnetes Menü Bei Fehler mit sechs Einträgen von Freie Wahl bis Makellos](../../assets/error-menu-light.png#only-light){.image-frame .image-zoom-on width="485"}
-![Geöffnetes Menü Bei Fehler mit sechs Einträgen von Freie Wahl bis Makellos](../../assets/error-menu-dark.png#only-dark){.image-frame .image-zoom-on width="485"}
+![Geöffnetes Menü Bei Fehler mit sechs Einträgen von Freie Wahl bis Makellos](../../assets/error-menu-light.png#only-light){.image-frame .image-zoom-on width="189"}
+![Geöffnetes Menü Bei Fehler mit sechs Einträgen von Freie Wahl bis Makellos](../../assets/error-menu-dark.png#only-dark){.image-frame .image-zoom-on width="189"}
 ^^^ Das Menü „Bei Fehler“ in einer Lektion.
 
 | Modus | Was passiert | Passt, wenn du |
@@ -32,8 +31,8 @@ Eingestellt ist zuerst „Freie Wahl“.
 Bei diesen beiden Modi kann ein Durchgang scheitern. Der Text verblasst dann bis auf das Wort, an dem es lag. Bei „Makellos“ steht darüber, welches Zeichen erwartet war und welches du getippt hast, bei „Wortgenau“ das falsche Wort. Hör kurz auf zu tippen, dann startet ++"Leertaste"++ einen neuen Versuch.
 
 ^^^
-![Gescheiterter Durchgang im Modus Makellos mit Hinweis auf erwartetes und getipptes Zeichen](../../assets/flawless-failed-light.png#only-light){.image-frame .image-zoom-on width="838"}
-![Gescheiterter Durchgang im Modus Makellos mit Hinweis auf erwartetes und getipptes Zeichen](../../assets/flawless-failed-dark.png#only-dark){.image-frame .image-zoom-on width="838"}
+![Gescheiterter Durchgang im Modus Makellos mit Hinweis auf erwartetes und getipptes Zeichen](../../assets/flawless-failed-light.png#only-light){.image-zoom-on width="838"}
+![Gescheiterter Durchgang im Modus Makellos mit Hinweis auf erwartetes und getipptes Zeichen](../../assets/flawless-failed-dark.png#only-dark){.image-zoom-on width="838"}
 ^^^ Ein gescheiterter Versuch im Modus „Makellos“. Er landet nicht in der Statistik.
 
 „Makellos“ kannst du nur wählen, solange der laufende Durchgang noch keinen Fehler hat, „Wortgenau“ nur, solange kein falsches Wort stehen geblieben ist. Sonst starte vorher mit ++cmd+enter++ neu.

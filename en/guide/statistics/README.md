@@ -1,7 +1,6 @@
 ---
 title: Statistics and points in Ten Typing Fingers
 description: Understand speed, accuracy, errors, points, and ranks, find typing errors on the keyboard, and practice single keys.
-icon: material-chart-line
 navigation:
   title: Statistics
   order: 60
@@ -32,8 +31,8 @@ After three sessions, a curve appears. The ring marks your best result, and the 
 Click the points or press ++cmd+i++, and the app shows you how they add up.
 
 ^^^
-![Open box with the calculation of the points and the limits of the ranks](../../assets/points-light.png#only-light){.image-frame .image-zoom-on width="605"}
-![Open box with the calculation of the points and the limits of the ranks](../../assets/points-dark.png#only-dark){.image-frame .image-zoom-on width="605"}
+![Open box with the calculation of the points and the limits of the ranks](../../assets/points-light.png#only-light){.image-frame .image-zoom-on width="309"}
+![Open box with the calculation of the points and the limits of the ranks](../../assets/points-dark.png#only-dark){.image-frame .image-zoom-on width="309"}
 ^^^ How the points are calculated, and where each rank begins.
 
 For every error you leave in the text, five characters are subtracted from the ones you typed. If you still reach 300 characters per minute, which is 60 WPM, you get 1,000 points. That’s the maximum. Corrected errors cost no points, only the time it takes to fix them.
@@ -54,8 +53,8 @@ At the top, under Statistics, you can read how much speed you need for the next 
 The keyboard on the left shows where you made mistakes. The stronger the red, the higher the error rate. The exact numbers are in the list below. Keys that weren’t in the text are pale.
 
 ^^^
-![Detail of the distribution of typing errors with red keys and a list](../../assets/typo-distribution-light.png#only-light){.image-frame .image-zoom-on width="585"}
-![Detail of the distribution of typing errors with red keys and a list](../../assets/typo-distribution-dark.png#only-dark){.image-frame .image-zoom-on width="585"}
+![Detail of the distribution of typing errors with red keys and a list](../../assets/typo-distribution-light.png#only-light){.image-zoom-on width="571"}
+![Detail of the distribution of typing errors with red keys and a list](../../assets/typo-distribution-dark.png#only-dark){.image-zoom-on width="571"}
 ^^^ Red keys and the list of your most common errors.
 
 Move the pointer over the card, and two buttons appear. # sorts the list by number of errors, % by error rate. Click a key to see what you typed instead. If you mix up two keys more often, you’ll find them under “Often confused”.
@@ -67,8 +66,8 @@ Move the pointer over the card, and two buttons appear. # sorts the list by numb
 3. Type the words until the red is gone.
 
 ^^^
-![Small exercise on top of the statistics with one red key and a typing line](../../assets/practice-key-light.png#only-light){.image-frame .image-zoom-on width="960"}
-![Small exercise on top of the statistics with one red key and a typing line](../../assets/practice-key-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+![Small exercise on top of the statistics with one red key and a typing line](../../assets/practice-key-light.png#only-light){.image-frame .image-zoom-on width="667"}
+![Small exercise on top of the statistics with one red key and a typing line](../../assets/practice-key-dark.png#only-dark){.image-frame .image-zoom-on width="667"}
 ^^^ The key gets paler with every correct keystroke.
 
 There is no clock here, and the result isn’t saved. ++"esc"++ closes the exercise.
@@ -82,8 +81,8 @@ Numbers, punctuation, and the space bar can’t be practiced here. Create [your 
 On the right you see your speed over the whole session, with your errors in red below it. You can often spot a pattern here. Maybe you slow down toward the end, or one error leads straight to the next.
 
 ^^^
-![Enlarged section of the chart with a marked spot and the text at that point](../../assets/chart-detail-light.png#only-light){.image-frame .image-zoom-on width="580"}
-![Enlarged section of the chart with a marked spot and the text at that point](../../assets/chart-detail-dark.png#only-dark){.image-frame .image-zoom-on width="580"}
+![Enlarged section of the chart with a marked spot and the text at that point](../../assets/chart-detail-light.png#only-light){.image-zoom-on width="572"}
+![Enlarged section of the chart with a marked spot and the text at that point](../../assets/chart-detail-dark.png#only-dark){.image-zoom-on width="572"}
 ^^^ Zoomed in: speed, errors, and the text at this point.
 
 Click a spot to see the text that belongs to it. Zoom with the mouse wheel or ++plus++ and ++minus++, and press ++0++ to show everything again. Pauses are cut out of the chart.

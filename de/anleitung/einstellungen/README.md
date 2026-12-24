@@ -1,7 +1,6 @@
 ---
 title: Einstellungen von Ten Fingers
 description: Hell oder dunkel, Schrift und Größe des Tipptextes, Cursorform, Abdimmen und Zoom in Ten Fingers einstellen.
-icon: material-tune
 navigation:
   title: Einstellungen
   order: 80
