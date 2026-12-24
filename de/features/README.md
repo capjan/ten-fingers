@@ -1,6 +1,6 @@
 ---
 title: Funktionen – Ten Fingers
-description: Entdecke Lektionen, Tastaturhilfen und Trainingsstatistiken in Ten Fingers für macOS.
+description: Entdecke Lektionen, Trainings auf Zeit, Tastaturhilfen und Statistiken in Ten Fingers für macOS.
 navigation:
   title: Funktionen
   order: 10
@@ -18,9 +18,22 @@ Beginne mit der Grundstellung und erweitere deinen Übungsbereich Schritt für S
 ![Lektionsübersicht mit Übungen, Tastaturabdeckung und persönlichen Fortschrittswerten](../assets/lesson-selection-light.png#only-light)
 ![Lektionsübersicht mit Übungen, Tastaturabdeckung und persönlichen Fortschrittswerten](../assets/lesson-selection-dark.png#only-dark)
 
-Du möchtest einen eigenen Text üben? Lege eine eigene Lektion an und trainiere mit den Inhalten, die für dich relevant sind.
+- **Schritt für Schritt:** Die Lektionen führen von der Grundstellung bis zu Großschreibung, Satzzeichen und Zahlen.
+- **Für Entwickler:** Übe auch mit Begriffen aus Programmiersprachen.
+- **Eigene Lektionen:** Trainiere mit deinen eigenen Texten, auch mit Quellcode samt Tabulatoren und Zeilenumbrüchen.
 
-## 2. Mit hilfreicher Orientierung üben
+## 2. Auf Zeit trainieren
+
+Du kennst die Tasten und möchtest schneller werden? In den Trainings tippst du zufällige Wörter gegen die Uhr, von 30 Sekunden bis 5 Minuten.
+
+![Übersicht der Trainings mit Themen, Tempo und bisherigem Verlauf](../assets/timed-training-light.png#only-light)
+![Übersicht der Trainings mit Themen, Tempo und bisherigem Verlauf](../assets/timed-training-dark.png#only-dark)
+
+- **Fertige Wortlisten:** Beginne mit „Top 200“, „Top 1000“ oder einem von sechs Themen, von Tech bis Reisen.
+- **Eigene Trainings:** Lege mit ⌘N ein Training mit deiner eigenen Wortliste an.
+- **Textoptionen:** Nimm Satzzeichen, Zahlen und Großbuchstaben dazu. Jede Kombination hat ihren eigenen Verlauf.
+
+## 3. Mit hilfreicher Orientierung üben
 
 Konzentriere dich auf den Übungstext. Die virtuelle Tastatur unterstützt dich dabei, die nächste Taste mit dem passenden Finger zu treffen.
 
@@ -28,26 +41,68 @@ Konzentriere dich auf den Übungstext. Die virtuelle Tastatur unterstützt dich 
 ![Tipptraining mit Übungstext, hervorgehobener Taste und farbigen Fingerzonen](../assets/typing-training-dark.png#only-dark)
 
 - **Nächste Taste:** Sieh auf der virtuellen Tastatur, welcher Anschlag als Nächstes kommt.
-- **Fingerzonen:** Nutze farbige Bereiche zur Zuordnung der Finger – dauerhaft oder nur für die aktuelle Zone.
+- **Fingerzonen:** Nutze farbige Bereiche zur Zuordnung der Finger, dauerhaft oder nur für die aktuelle Zone.
+- **Handanzeige:** Sieh, welcher Finger dran ist, auch bei der Umschalttaste.
 - **Grundstellung:** Lass dir die Ausgangsposition deiner Finger anzeigen.
-- **Eigene Einstellungen:** Schalte Hilfen im Lektionsmenü passend zu deinem Lernstand ein oder aus.
+- **Blickführung:** Lass den Text an einem festen Fokuspunkt vorbeilaufen oder lies ihn Zeile für Zeile.
+- **Akzenttasten:** Übe auch Zeichen wie é, ñ oder â. Die Tastatur zeigt dir jeden einzelnen Tastendruck.
+- **Weniger Hilfe, mehr Können:** Blende Tastenbeschriftung, Fingerzonen oder die ganze Tastatur aus, sobald du sicherer wirst.
+- **Fehlerton:** Auf Wunsch hörst du einen Tippfehler sofort.
+- **Automatische Pause:** Hörst du auf zu tippen, hält die Zeitmessung an. Nach wie vielen Sekunden, bestimmst du.
+- **Ruhe beim Tippen:** Menü und Navigation treten zurück, der Hintergrund lässt sich in drei Stufen abdimmen.
 
-## 3. Ergebnisse verstehen und gezielt weiterüben
+### So streng, wie du möchtest
 
-Nach einer abgeschlossenen Übung zeigt dir die Auswertung Geschwindigkeit, Genauigkeit, Fehler und Punkte. Die Fehlerverteilung auf der Tastatur hilft dir, unsichere Tasten zu erkennen; der zeitliche Verlauf macht Schwankungen während des Trainings sichtbar.
+Du bestimmst, was bei einem Tippfehler passiert:
+
+| Fehlermodus | Was passiert |
+| --- | --- |
+| Freie Wahl | Du entscheidest, ob du korrigierst oder weitertippst. |
+| Fortsetzen | Der Fehler wird markiert und du tippst weiter. |
+| Stoppen | Der Fehler wird markiert und es geht erst mit der richtigen Taste weiter. |
+| Korrektur | Jeder Fehler muss mit der Rückschritttaste korrigiert werden. |
+| Wortgenau | Der Durchgang endet, sobald du ein falsches Wort verlässt. |
+| Makellos | Der Durchgang endet beim ersten Tippfehler. |
+
+## 4. Ergebnisse verstehen und gezielt weiterüben
+
+Nach einer abgeschlossenen Übung zeigt dir die Auswertung Geschwindigkeit, Genauigkeit, Fehler und Punkte, jeweils mit Verlauf und Bestwert. Die Fehlerverteilung auf der Tastatur hilft dir, unsichere Tasten zu erkennen; der zeitliche Verlauf macht Schwankungen während des Trainings sichtbar.
 
 ![Trainingsergebnis mit Geschwindigkeit, Genauigkeit, Fehlerverteilung und Verlauf](../assets/training-results-light.png#only-light)
 ![Trainingsergebnis mit Geschwindigkeit, Genauigkeit, Fehlerverteilung und Verlauf](../assets/training-results-dark.png#only-dark)
 
-Wiederhole die Lektion, um an diesen Stellen zu arbeiten, oder kehre zur Übersicht zurück und wähle deine nächste Übung.
+Wähle eine Taste in der Fehlerverteilung und übe sie sofort, ohne die Statistik zu verlassen. „Schwachstellen üben“ im Menü „Training“ nimmt dir die Auswahl ab und trainiert die Buchstaben mit den meisten Fehlern. Danach wiederholst du die Übung oder gehst direkt zur nächsten.
+
+- **Punkte und Ränge:** Arbeite dich vom Anfänger bis zum Meister hoch. Die Statistik sagt dir, wie viel Tempo bis zum nächsten Rang fehlt.
+- **Häufig verwechselt:** Erkenne, welche Taste du statt der richtigen getroffen hast.
+- **Verlauf im Detail:** Zoome in das Diagramm und sieh, wann dein Tempo nachlässt und wo Fehler passieren.
+- **Gesamtstatistik:** Trainingszeit, getippte Zeichen, Tempo und Genauigkeit über alle Durchgänge.
+
+## Passend zu deiner Tastatur
+
+- **Sprachen:** Lektionen gibt es auf Dänisch, Deutsch, Englisch, Finnisch, Französisch, Griechisch, Italienisch, Niederländisch, Norwegisch (Bokmål), Polnisch, Portugiesisch, Rumänisch, Russisch, Schwedisch, Spanisch, Tschechisch, Türkisch, Ukrainisch und Ungarisch.
+- **Eingabequellen:** 35 Layouts werden unterstützt, darunter auch Dvorak und Colemak. Ten Fingers erkennt automatisch, welches du gerade verwendest.
+- **Bauform:** Die Bildschirmtastatur zeigt dein MacBook oder Magic Keyboard, als ISO oder ANSI.
+- **Oberfläche:** Die App selbst gibt es auf Deutsch, Englisch, Dänisch, Französisch, Spanisch, Italienisch, Niederländisch und Portugiesisch.
 
 ## Angenehm bedienen, konzentriert bleiben
 
-**Mit der Tastatur navigieren.** Nutze Pfeiltasten, Tab, Eingabe und Escape, um dich auch zwischen den Übungen durch die App zu bewegen. Maus und Trackpad stehen dir ebenfalls zur Verfügung.
+- **Hell, dunkel und deine Farbe:** Wähle das Erscheinungsbild. Die Akzentfarbe übernimmt Ten Fingers aus deinen Systemeinstellungen.
+- **Gut lesbar:** Vergrößere die ganze App auf bis zu 200 % oder nur den Tipptext. Für ihn wählst du auch Schrift, Hervorhebung und eine von vier Cursorformen.
+- **Ohne Maus:** Die App lässt sich komplett mit der Tastatur bedienen. Maus und Trackpad stehen dir ebenfalls zur Verfügung.
 
-**Die Darstellung anpassen.** Wähle das helle oder dunkle Erscheinungsbild und passe die Textgröße über das Menü „Darstellung“ an.
+| Tastenkürzel | Wirkung |
+| --- | --- |
+| ⌘N | Neue Lektion oder neues Training anlegen |
+| ⌘Return | Neu starten oder wiederholen |
+| ⇧⌘Return | Nächste Lektion oder nächstes Training |
+| ⌘1 bis ⌘9 | Hilfen im Training ein- und ausschalten |
+| ⌘I | Punkte in der Statistik erklären |
+| ⌘+, ⌘− und ⌘0 | Ansicht vergrößern, verkleinern und zurücksetzen |
 
-**Lokal und ohne Werbung trainieren.** Ten Fingers ist eine native macOS-App. Deine Trainingsdaten bleiben auf deinem Mac. Du brauchst kein Benutzerkonto. [Datenschutz in der App](../datenschutz-macos/README.md).
+## Einmal kaufen, privat trainieren
+
+Kein Abo, keine In-App-Käufe, keine Werbung. Du brauchst kein Benutzerkonto, und deine Trainingsdaten bleiben auf deinem Mac. [Datenschutz in der App](../datenschutz-macos/README.md).
 
 ## Starte dein nächstes Training
 

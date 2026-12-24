@@ -1,6 +1,6 @@
 ---
 title: Ten Typing Fingers – Learn touch typing on your Mac
-description: Learn touch typing with Ten Typing Fingers for macOS. Guided lessons, visual keyboard hints, and personal training statistics.
+description: Learn touch typing with Ten Typing Fingers for macOS. Guided lessons, timed practice, keyboard hints, and statistics. Buy once, no subscription, no ads.
 navigation:
   title: Home
   order: 0
@@ -15,7 +15,7 @@ page:
 
 ```hero
 title: Learn touch typing on your Mac
-text: Build confidence at the keyboard with guided lessons, colour-coded hints, and progress statistics.
+text: Build confidence at the keyboard with guided lessons, timed practice, colour-coded hints, and progress statistics.
 effect: flow
 width: full
 align: center
@@ -28,7 +28,7 @@ actions:
     link: https://apps.apple.com/us/app/ten-typing-fingers/id6483865396
 ```
 
-For macOS 14 or later · No ads · Training data stays on your Mac
+For macOS 14 or later · Buy once: no subscription, no in-app purchases, no ads · Training data stays on your Mac
 
 <div class="image-gallery">
 
@@ -43,9 +43,14 @@ For macOS 14 or later · No ads · Training data stays on your Mac
 ^^^ Follow the virtual keyboard to find the next key and the finger to use.
 
 ^^^
+![Timed practice overview with topics, speed, and history](assets/timed-training-light.png#only-light){.image-frame .image-zoom-on width="960"}
+![Timed practice overview with topics, speed, and history](assets/timed-training-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
+^^^ Practise against the clock with random words from ready-made topics or your own word list.
+
+^^^
 ![Training statistics with speed, accuracy, error distribution, and a timeline](assets/training-results-light.png#only-light){.image-frame .image-zoom-on width="960"}
 ![Training statistics with speed, accuracy, error distribution, and a timeline](assets/training-results-dark.png#only-dark){.image-frame .image-zoom-on width="960"}
-^^^ Review your speed and accuracy, and see which keys need more practice.
+^^^ Review your speed and accuracy, and see which keys to practise next.
 
 </div>
 
@@ -53,9 +58,9 @@ For macOS 14 or later · No ads · Training data stays on your Mac
 
 ## Made for your Mac
 
-A native macOS app with light and dark appearances. Use your keyboard, mouse, or trackpad, and adjust the text size to suit you.
+A native macOS app with light and dark appearances. Use your keyboard, mouse, or trackpad, and adjust the text size to suit you. Lessons are available in 19 languages and for 35 input sources, and the on-screen keyboard matches your MacBook or Magic Keyboard.
 
-Your training data is stored locally. There is no account to create and no advertising to interrupt your practice. [Read about app privacy](privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/README.md).
+Your training data is stored locally. There is no account to create. You buy the app once, with no subscription and no in-app purchases, and no advertising interrupts your practice. [Read about app privacy](privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/README.md).
 
 ## Ready for your first lesson?
 

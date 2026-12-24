@@ -3,7 +3,7 @@
   "isRoot": true,
   "tools": {
     "mdu": {
-      "version": "6.6.0",
+      "version": "6.12.1",
       "commands": [
         "mdu"
       ],
