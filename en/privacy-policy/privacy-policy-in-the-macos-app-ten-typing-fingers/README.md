@@ -9,29 +9,66 @@ navigation:
 
 # Privacy Policy in the macOS App Ten Typing Fingers
 
-We take data protection and privacy seriously! In our macOS app Ten Typing Fingers, we do not collect any personal information, either directly or indirectly.
+In short: Ten Typing Fingers does not collect data about you. What you practice stays on your Mac.
 
-## Data collection and usage
+## Who is responsible
 
-The macOS app Ten Typing Fingers does not collect any personal data such as names, mail addresses, location data or other personal information.
+Jan Ruhländer<br>
+Email: [privacy@tenfingers.app](mailto:privacy@tenfingers.app)
 
-## Tracking
+My postal address is in the imprint: [https://en.tenfingers.app/contact/](https://en.tenfingers.app/contact/)
 
-The Ten Typing Fingers app does not use any tracking technologies to record user activities.
+## What the app stores
 
-## Disclosure of data to third parties
+Your results, your own lessons and practice, and your settings are stored only on your Mac. The app sends none of it to me or to anyone else. There is no iCloud sync.
 
-As we do not collect any personal data, there is nothing that could be passed on.
+You can delete results, your own lessons, and your own practice in the app. To remove everything, delete the app and then this folder. In the Finder, choose “Go” and then “Go to Folder”:
 
-## Contact Information
+```text
+~/Library/Containers/com.ruhlaender.TenTypingFingers
+```
 
-If you have any questions or concerns about our privacy practices, please contact us at [privacy@tenfingers.app](mailto:privacy@tenfingers.app).
+## No tracking
+
+The app contains no ads and no analytics or tracking services. It works offline.
+
+## App Store and crash reports
+
+Purchases, updates, and ratings are handled by Apple. [Apple’s privacy policy](https://www.apple.com/legal/privacy/) applies to them.
+
+If you have turned on “Share with app developers” in macOS, Apple may provide me with crash reports and usage statistics. They don’t tell me who you are, and I use them only to find bugs and improve the app. You can turn this off in System Settings under “Privacy & Security” and “Analytics & Improvements”.
+
+## When you write to me
+
+In the Help menu, “Contact Developer” opens your email app. The email already contains the versions of the app and of macOS. You see everything beforehand, can change it, and send the email yourself.
+
+I then receive your email address, your name if it is part of the email, and everything you write or attach. I use this only to reply to you and to sort out the problem or question. The legal basis is my legitimate interest in answering requests (Art. 6(1)(f) GDPR).
+
+Email is handled by my provider, Variomedia. I delete messages once your request is settled and I no longer need them.
+
+## Your rights
+
+If I hold data about you, for example because you wrote to me, I will tell you what it is when you ask. Within the scope of the GDPR, you can also have it corrected or deleted, or have its processing restricted.
+
+You can also object to the processing on grounds relating to your particular situation.
+
+A short email to [privacy@tenfingers.app](mailto:privacy@tenfingers.app) is enough.
+
+You can also complain to a data protection authority. The one responsible for me is:
+
+Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein<br>
+Holstenstraße 98<br>
+24103 Kiel<br>
+Germany<br>
+[https://www.datenschutzzentrum.de/](https://www.datenschutzzentrum.de/)
 
 ## Changes to this privacy policy
 
-This Privacy Policy may be updated from time to time to reflect changes to our privacy practices. The current version is available at this address:
+If something changes in the app or in the law, I update this policy. The current version is available at this address:
 
 [https://en.tenfingers.app/privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/](https://en.tenfingers.app/privacy-policy/privacy-policy-in-the-macos-app-ten-typing-fingers/)
+
+Last changed: December 24, 2026
 
 ---
 
