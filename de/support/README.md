@@ -15,10 +15,10 @@ Wenn du dort nicht weiterkommst, schreib mir an [support@tenfingers.app](mailto:
 
 ## Oft gesucht
 
-- [Den Fehlerton ausschalten](../anleitung/tipphilfen/README.md#tone-und-pausen)
-- [Ein Ergebnis fehlt](../anleitung/fragen/README.md#uben)
+- [Den Fehlerton ausschalten](../anleitung/tipphilfen/README.md#toene-und-pausen)
+- [Ein Ergebnis fehlt](../anleitung/fragen/README.md#ueben)
 - [Die Bildschirmtastatur sieht falsch aus](../anleitung/tastatur/README.md#iso-oder-ansi)
-- [Schwache Tasten üben](../anleitung/statistik/README.md#schwache-tasten-uben)
+- [Schwache Tasten üben](../anleitung/statistik/README.md#schwache-tasten-ueben)
 - [Hilfen ausblenden](../anleitung/tipphilfen/README.md#blind-tippen-lernen)
 
 ## Einen Fehler melden

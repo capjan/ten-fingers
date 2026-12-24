@@ -80,7 +80,7 @@ Sobald du die Tasten kennst, nimm die Hilfen Stück für Stück weg. Diese Reihe
 
 Wenn die Genauigkeit einbricht, schalte die letzte Hilfe wieder ein und übe ein paar Tage damit weiter.
 
-## Töne und Pausen
+## Töne und Pausen {#toene-und-pausen}
 
 - **Fehlerton:** Du hörst sofort, wenn du dich vertippst. Zum Ausschalten nimmst du in der Menüleiste „Training“ und dann „Fehlerton“.
 - **Timeout:** Tippst du 2, 5 oder 8 Sekunden lang nichts, macht die Lektion eine Pause und die Uhr hält an. Praktisch, wenn oft das Telefon klingelt. Einstellen oder ausschalten kannst du das in der Menüleiste unter „Training“ und „Timeout“.

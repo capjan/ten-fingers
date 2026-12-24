@@ -19,7 +19,7 @@ Die Anleitung beschreibt die neueste Version. Wenn bei dir etwas anders aussieht
 - [Lektionen](lektionen/README.md): der Kurs, und wie du eigene Texte übst.
 - [Trainings auf Zeit](trainings/README.md): zufällige Wörter gegen die Uhr.
 - [Statistik](statistik/README.md): was die Zahlen bedeuten.
-- [Schwache Tasten üben](statistik/README.md#schwache-tasten-uben): genau die Buchstaben, bei denen es hakt.
+- [Schwache Tasten üben](statistik/README.md#schwache-tasten-ueben): genau die Buchstaben, bei denen es hakt.
 
 ## Anpassen
 

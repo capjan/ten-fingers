@@ -26,7 +26,7 @@ Ein Vorschlag für die ersten Wochen:
 | 2 und 3 | obere Reihe, „Basis 2“ bis „Basis 6“ | jede Taste mit dem richtigen Finger |
 | 4 | untere Reihe, „Basis 7“ und „Basis 8“ | ruhige Hände, wenig Bewegung |
 | 5 | ganze Sätze, „Basis 9“ und „Basis 10“ | beide Umschalttasten benutzen |
-| ab 6 | Zahlen, häufige Wörter und Trainings auf Zeit | [schwache Tasten gezielt üben](../../anleitung/statistik/README.md#schwache-tasten-uben) |
+| ab 6 | Zahlen, häufige Wörter und Trainings auf Zeit | [schwache Tasten gezielt üben](../../anleitung/statistik/README.md#schwache-tasten-ueben) |
 
 Der Plan ist nur ein Anhaltspunkt. Bleib so lange bei einer Lektion, bis sie sich leicht anfühlt.
 
@@ -42,7 +42,7 @@ Irgendwann musst du auch außerhalb der App mit zehn Fingern schreiben, sonst ü
 
 ## Wenn es nicht vorangeht
 
-- **Das Tempo steht seit Wochen still.** Schau in die [Statistik](../../anleitung/statistik/README.md). Oft bremsen nur zwei oder drei Tasten. [Übe diese einzeln](../../anleitung/statistik/README.md#schwache-tasten-uben).
+- **Das Tempo steht seit Wochen still.** Schau in die [Statistik](../../anleitung/statistik/README.md). Oft bremsen nur zwei oder drei Tasten. [Übe diese einzeln](../../anleitung/statistik/README.md#schwache-tasten-ueben).
 - **Die Fehler werden mehr.** Du bist zu schnell. Nimm bewusst Tempo heraus oder stelle den [Fehlermodus](../../anleitung/fehlermodi/README.md) auf „Stoppen“.
 - **Du schaust immer noch auf die Tasten.** Lege ein Tuch über deine Hände oder blende in Ten Fingers die [Tastenbeschriftung](../../anleitung/tipphilfen/README.md#blind-tippen-lernen) aus.
 - **Die Lust fehlt.** Tippe etwas, das dich interessiert. Liedtexte, ein Rezept oder ein [eigenes Training](../../anleitung/trainings/README.md#eigenes-training-anlegen) mit Wörtern aus deinem Hobby.

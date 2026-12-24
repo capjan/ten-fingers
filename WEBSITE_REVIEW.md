@@ -66,6 +66,8 @@ Capture each scene in both appearances with the same state and framing, at 100% 
 
 Run `dotnet tool restore`, then `dotnet mdu lint` and `dotnet mdu render` for both `de` and `en`. The local tool manifest and CI Docker digest both pin MDU 6.12.1.
 
+The container builds anchors for umlauts differently from macOS (`ueben` instead of `uben`). Give a heading with an umlaut a fixed anchor such as `{#ueben}` if another page links to it. Run `DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1 dotnet mdu lint de` to check locally what the container will report.
+
 In a browser, check explicit Light and Dark plus automatic appearance, the matching image in the lightbox, primary navigation, download links, and narrow layouts. A pair must display exactly one image in every appearance.
 
 ## Check with every app release

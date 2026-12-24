@@ -55,7 +55,7 @@ Ein paar Ideen: Vokabeln, Namen aus dem Kollegium, medizinische Begriffe, Befehl
 
 Das geht wie bei den Lektionen: Klicke mit der rechten Maustaste auf die Kachel oder benutze ++option+enter++ und ++"Rücktaste"++. Änderst du die Wörter eines Trainings, das schon Ergebnisse hat, fragt Ten Fingers nach. Mit „Als neues Training speichern“ behältst du deinen bisherigen Verlauf.
 
-Willst du nur einzelne Buchstaben üben, geht das schneller über die [Statistik](../statistik/README.md#schwache-tasten-uben).
+Willst du nur einzelne Buchstaben üben, geht das schneller über die [Statistik](../statistik/README.md#schwache-tasten-ueben).
 
 ## Woher stammen die Wörter?
 

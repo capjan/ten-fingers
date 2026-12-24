@@ -74,7 +74,7 @@ Ja. Auf dem Bildschirm siehst du zwar eine Tastatur von Apple, tippen kannst du 
 
 </details>
 
-## Üben
+## Üben {#ueben}
 
 <details>
 <summary>Was ist der Unterschied zwischen einer Lektion und einem Training?</summary>

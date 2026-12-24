@@ -8,7 +8,7 @@ navigation:
 
 # Statistik
 
-Nach jedem abgeschlossenen Durchgang siehst du, wie es gelaufen ist. Mit den Zahlen am unteren Rand blätterst du zu früheren Durchgängen derselben Lektion. Fehlt einer, hilft die Antwort in den [häufigen Fragen](../fragen/README.md#uben).
+Nach jedem abgeschlossenen Durchgang siehst du, wie es gelaufen ist. Mit den Zahlen am unteren Rand blätterst du zu früheren Durchgängen derselben Lektion. Fehlt einer, hilft die Antwort in den [häufigen Fragen](../fragen/README.md#ueben).
 
 ^^^
 ![Statistik mit vier Kennzahlen, Tippfehlerverteilung und zeitlichem Verlauf](../../assets/training-results-light.png#only-light){.image-frame .image-zoom-on width="960"}
@@ -59,7 +59,7 @@ Die Tastatur links zeigt, wo du dich vertippt hast. Je kräftiger das Rot, desto
 
 Wenn du mit der Maus über die Karte fährst, erscheinen zwei Knöpfe. „#“ sortiert die Liste nach der Anzahl der Fehler, „%“ nach der Fehlerquote. Klickst du eine Taste an, siehst du auch, was du stattdessen getippt hast. Verwechselst du zwei Tasten öfter, steht das unter „Häufig verwechselt“.
 
-## Schwache Tasten üben
+## Schwache Tasten üben {#schwache-tasten-ueben}
 
 1. Klicke in der Tippfehlerverteilung auf eine Taste.
 2. Oben in der Karte erscheint ein Knopf, zum Beispiel „I üben“. Klicke darauf.
